@@ -1,0 +1,33 @@
+name: Deploy GPTC public website only
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: deploy-gptccc-production
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate public website
+        run: |
+          node scripts/check-purchase-link-lock.mjs
+          node scripts/check-site-host-consistency.mjs
+          node --check scripts/deploy-public-site.mjs
+          node scripts/deploy-public-site.mjs --dry-run
+      - name: Upload public pages and assets only
+        env:
+          PANEL_BASE: ${{ secrets.PANEL_BASE }}
+          PANEL_ENTRANCE: ${{ secrets.PANEL_ENTRANCE }}
+          PANEL_USER: ${{ secrets.PANEL_USER }}
+          PANEL_PASS: ${{ secrets.PANEL_PASS }}
+          PANEL_TARGET_DIR: ${{ secrets.PANEL_TARGET_DIR }}
+        run: node scripts/deploy-public-site.mjs
+      - name: Verify public website
+        run: node scripts/verify-public-site.mjs
