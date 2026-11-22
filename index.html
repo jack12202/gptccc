@@ -4,573 +4,230 @@
 <meta charset="utf-8">
 <meta name="baidu-site-verification" content="codeva-BqLcgk5jWi">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="GPTC.cc 提供 ChatGPT Plus / Pro 充值升级协助，充值到用户自己的账号。GPT充值，5分钟完成；支持支付宝和微信付款，无需提供账号密码、无需信用卡，Plus 可先购买激活码再进入 GPTC 站内充值中心，特殊情况可联系人工处理。">
-<link rel="canonical" href="https://www.gptc.cc/">
-<meta property="og:title" content="GPT充值，5分钟完成 | GPTC.cc">
-<meta property="og:description" content="ChatGPT Plus / Pro 充值升级到自己的账号，无需提供账号密码和信用卡，支持先购买激活码再进入 GPTC 站内充值中心，大部分正常订单可在5分钟内完成。">
 <title>GPT充值，5分钟完成 | ChatGPT Plus / Pro 充值升级 | GPTC.cc</title>
+<meta name="description" content="GPTC.cc 提供 ChatGPT Plus(¥188/月)、Pro 100(¥880)、Pro 200(¥1580)、Pro 500(¥3880) 原号直充升级，支持微信支付宝付款、无需账号密码与海外信用卡，支持+5%正规电子发票与企业对公转账。">
+<link rel="canonical" href="https://www.gptc.cc/">
+<meta property="og:title" content="GPT充值，5分钟完成 | ChatGPT Plus / Pro 充值升级 | GPTC.cc">
+<meta property="og:description" content="ChatGPT Plus / Pro 原号直充，支持微信支付宝付款，无需账号密码和海外信用卡，30天订阅保障。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.gptc.cc/">
 <style>
 :root{
-  --bg:#f7f8fb;
-  --ink:#151823;
-  --muted:#626b7c;
-  --line:#e7eaf0;
-  --card:#ffffff;
-  --soft:#f0f3f8;
+  --bg-white:#ffffff;
+  --bg-gray:#f8fafc;
+  --ink:#0f172a;
+  --muted:#475569;
+  --light:#64748b;
+  --line:#e2e8f0;
+  --soft:#eff6ff;
   --brand:#2563eb;
   --brand-dark:#1d4ed8;
-  --green:#0f9f6e;
-  --orange:#f59e0b;
-  --shadow:0 18px 44px rgba(18,24,38,.10);
-  --radius:14px;
+  --navy:#0f172a;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(15,23,42,.05);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
   margin:0;
-  font-family:"HarmonyOS Sans SC","Source Han Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  font-family:"HarmonyOS Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
   color:var(--ink);
-  background:
-    radial-gradient(circle at 12% 8%,rgba(37,99,235,.10),transparent 28%),
-    radial-gradient(circle at 88% 18%,rgba(15,159,110,.10),transparent 26%),
-    var(--bg);
-  -webkit-text-size-adjust:100%;
+  background:var(--bg-white);
+  -webkit-font-smoothing:antialiased;
 }
-a{color:inherit}
-button{font:inherit}
-.wrap{width:min(1160px,calc(100% - 40px));margin:0 auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+strong{color:var(--ink)}
+.wrap{width:min(1180px,calc(100% - 32px));margin:0 auto}
+
 .topbar{
-  position:sticky;
-  top:0;
-  z-index:50;
+  position:sticky;top:0;z-index:50;
   background:rgba(255,255,255,.94);
-  backdrop-filter:blur(16px);
+  backdrop-filter:blur(14px);
   border-bottom:1px solid var(--line);
 }
 .nav{
-  min-height:68px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:22px;
+  min-height:66px;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
 }
 .brand{
-  display:flex;
-  align-items:center;
-  gap:12px;
-  text-decoration:none;
-  min-width:max-content;
-}
-.brand-mark{
-  width:36px;
-  height:36px;
-  border-radius:10px;
-  display:grid;
-  place-items:center;
-  color:#fff;
-  font-weight:950;
-  background:var(--brand);
-}
-.brand-title{font-size:1.08rem;font-weight:950}
-.brand-sub{display:block;margin-top:2px;color:var(--muted);font-size:.76rem}
-.nav-links{display:flex;align-items:center;justify-content:flex-end;gap:6px;flex-wrap:wrap}
-.nav-links a,
-.nav-links button{
-  border:0;
-  background:transparent;
-  color:#2f3747;
-  text-decoration:none;
-  padding:9px 11px;
-  border-radius:10px;
-  cursor:pointer;
-  font-size:.9rem;
-  font-weight:800;
-}
-.nav-links a:hover,
-.nav-links button:hover{background:var(--soft)}
-.nav-links .nav-primary{
-  color:#fff;
-  background:var(--brand);
-}
-.hero{
-  background:linear-gradient(180deg,#fff 0%,#eef4ff 100%);
-  border-bottom:1px solid var(--line);
-}
-.hero-grid{
-  display:grid;
-  grid-template-columns:minmax(0,1fr) 390px;
-  gap:42px;
-  align-items:center;
-  padding:70px 0 54px;
-}
-.label{
-  display:inline-flex;
-  align-items:center;
-  padding:7px 12px;
-  border-radius:999px;
-  background:#e8f1ff;
-  color:#174ea6;
-  font-size:.86rem;
-  font-weight:900;
-}
-h1{
-  margin:18px 0 16px;
-  max-width:760px;
-  font-size:clamp(2.35rem,5vw,4.7rem);
-  line-height:1.05;
-  letter-spacing:0;
-}
-.lead{
-  max-width:720px;
-  margin:0;
-  color:#394255;
-  font-size:1.12rem;
-  line-height:1.85;
-}
-.service-note{
-  max-width:720px;
-  margin:10px 0 0;
-  color:#626b7c;
-  font-size:.92rem;
-  line-height:1.7;
-}
-.hero-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:30px 0 12px}
-.hero-primary-actions{display:flex;gap:12px;flex-wrap:wrap}
-.hero-tip{
-  display:inline-flex;
-  align-items:center;
-  min-height:38px;
-  padding:8px 14px;
-  border-radius:999px;
-  background:#fff7ed;
-  border:1px solid #fed7aa;
-  color:#9a3412;
-  font-size:.9rem;
-  font-weight:850;
-}
-.btn{
-  min-height:48px;
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  padding:12px 19px;
-  border-radius:11px;
-  border:1px solid var(--line);
-  background:#fff;
-  color:var(--ink);
-  cursor:pointer;
-  text-decoration:none;
-  font-weight:900;
-}
-.btn-primary{
-  border-color:var(--brand);
-  background:var(--brand);
-  color:#fff;
-  box-shadow:0 12px 28px rgba(37,99,235,.22);
-}
-.btn-primary:hover{background:var(--brand-dark)}
-.btn-outline:hover{background:var(--soft)}
-.btn-soft{
-  border-color:#dbeafe;
-  background:#eef5ff;
-  color:#174ea6;
-}
-.btn-soft:hover{background:#dbeafe}
-.trust-row{
-  display:flex;
-  flex-wrap:wrap;
-  gap:10px;
-  margin-top:18px;
-}
-.trust-row span{
-  display:inline-flex;
-  align-items:center;
-  min-height:36px;
-  padding:8px 12px;
-  border-radius:999px;
-  background:#fff;
-  border:1px solid var(--line);
-  color:#334155;
-  font-size:.88rem;
-  font-weight:850;
-}
-.metric-strip{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:12px;
-  margin-top:22px;
-}
-.metric{
-  padding:14px;
-  border:1px solid var(--line);
-  border-radius:14px;
-  background:rgba(255,255,255,.76);
-}
-.metric strong{display:block;font-size:1.18rem}
-.metric span{display:block;margin-top:4px;color:var(--muted);font-size:.84rem}
-.price-card{
-  background:var(--card);
-  border:1px solid var(--line);
-  border-radius:22px;
-  padding:24px;
-  box-shadow:var(--shadow);
-}
-.price-top{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:14px;
-  margin-bottom:12px;
-}
-.tag{
-  display:inline-flex;
-  padding:5px 9px;
-  border-radius:999px;
-  background:#e8fff6;
-  color:#047857;
-  font-size:.78rem;
-  font-weight:950;
+  display:inline-flex;align-items:center;gap:10px;
+  font-weight:900;font-size:18px;letter-spacing:-.02em;color:var(--ink);
   white-space:nowrap;
 }
-.price{
-  font-size:3.1rem;
-  font-weight:950;
-  line-height:1;
-  margin:8px 0;
+.brand-dot{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,#2563eb 0%,#3b82f6 100%);
+  color:#fff;display:grid;place-items:center;font-size:14px;font-weight:900;
 }
-.price small{font-size:1rem;color:var(--muted)}
-.note{color:var(--muted);line-height:1.7;font-size:.92rem}
-.quick-list{
-  display:grid;
-  gap:10px;
-  margin:18px 0;
+.nav-links{display:flex;align-items:center;gap:6px}
+.nav-links a{
+  color:var(--muted);padding:8px 14px;border-radius:10px;
+  font-size:14.5px;font-weight:700;transition:background .15s,color .15s;white-space:nowrap;
 }
-.quick-item{
-  display:flex;
-  gap:10px;
-  align-items:flex-start;
-  padding:12px;
-  border:1px solid var(--line);
-  border-radius:12px;
-  background:#fafbfe;
+.nav-links a:hover{background:#f1f5f9;color:var(--ink)}
+.nav-cta{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:9px 18px;border-radius:10px;
+  background:linear-gradient(135deg,#2563eb 0%,#3b82f6 100%);
+  color:#fff;font-size:14px;font-weight:800;white-space:nowrap;
+  box-shadow:0 8px 20px rgba(37,99,235,.22);transition:background .15s;
 }
-.num{
-  width:24px;
-  height:24px;
-  flex:0 0 24px;
-  display:grid;
-  place-items:center;
-  border-radius:8px;
-  background:#dbeafe;
-  color:#1d4ed8;
-  font-weight:950;
-  font-size:.82rem;
+.nav-cta:hover{background:var(--brand-dark)}
+
+.zone-white{background:var(--bg-white);border-bottom:1px solid var(--line)}
+.zone-gray{background:var(--bg-gray);border-bottom:1px solid var(--line)}
+.section{padding:48px 0}
+.hero-zone{
+  padding:44px 0 50px;
+  background:radial-gradient(60% 50% at 50% 0%,rgba(37,99,235,.08) 0%,rgba(59,130,246,.02) 45%,#ffffff 100%);
+  border-bottom:1px solid var(--line);
 }
-.full{width:100%}
-.mini-link{
-  display:block;
-  text-align:center;
-  color:var(--brand);
-  font-weight:900;
-  text-decoration:none;
-  margin-top:12px;
+.hero-head{text-align:center}
+.hero-head h1{
+  margin:0;font-size:clamp(28px,4vw,42px);line-height:1.18;
+  letter-spacing:-.03em;font-weight:900;color:var(--ink);
 }
-.section{padding:54px 0}
-.section h2{margin:0 0 10px;font-size:clamp(1.55rem,2.8vw,2.45rem)}
-.section-desc{margin:0 0 22px;color:var(--muted);line-height:1.75}
-.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.grid-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.card{
-  background:var(--card);
-  border:1px solid var(--line);
-  border-radius:var(--radius);
-  padding:20px;
-  box-shadow:0 12px 30px rgba(18,24,38,.05);
+.hero-head p{
+  margin:12px auto 0;max-width:680px;font-size:15.5px;line-height:1.75;color:var(--muted);
 }
-.plan{
-  display:flex;
-  flex-direction:column;
-  justify-content:space-between;
-  min-height:230px;
+.trust-strip{
+  margin:22px auto 0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;
+  font-size:13.5px;font-weight:700;color:var(--muted);
 }
-.plan.main{border-color:#bad0ff;box-shadow:0 16px 38px rgba(37,99,235,.10)}
-.plan.accent{border-color:#b6ead7;background:linear-gradient(180deg,#fff 0%,#f1fff8 100%)}
-.plan h3,.flow h3,.help-card h3,.faq h3{margin:0 0 8px;font-size:1.08rem}
-.solution-tag{
-  display:inline-flex;
-  width:max-content;
-  margin-bottom:12px;
-  padding:5px 9px;
-  border-radius:999px;
-  background:#eff6ff;
-  color:#1d4ed8;
-  font-size:.78rem;
-  font-weight:950;
+.trust-strip span{display:inline-flex;align-items:center;gap:6px}
+.trust-strip i{width:7px;height:7px;border-radius:999px;background:var(--brand);display:inline-block}
+
+.plans-grid{
+  margin-top:32px;
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch;
 }
-.plan-price{margin:16px 0;font-size:1.8rem;font-weight:950}
-.plan-price small{font-size:.92rem;color:var(--muted)}
-.muted{color:var(--muted);line-height:1.72}
-.flow{counter-reset:step}
-.flow .card:before{
-  counter-increment:step;
-  content:counter(step);
-  width:34px;
-  height:34px;
-  display:grid;
-  place-items:center;
-  border-radius:10px;
-  background:#e8f1ff;
-  color:var(--brand);
-  font-weight:950;
-  margin-bottom:14px;
+.plan-card{
+  display:flex;flex-direction:column;justify-content:space-between;
+  padding:22px;border-radius:var(--radius);border:1px solid var(--line);
+  background:#fff;box-shadow:var(--shadow);position:relative;
 }
-.proof{
-  display:grid;
-  grid-template-columns:.9fr 1.1fr;
-  gap:18px;
-  align-items:stretch;
+.plan-card.featured{
+  border-color:#93c5fd;
+  box-shadow:0 14px 34px rgba(37,99,235,.12);
 }
-.proof-lead{
-  background:#0f172a;
-  color:#fff;
-  border-radius:22px;
-  padding:26px;
-  box-shadow:var(--shadow);
+.plan-badge{
+  display:inline-flex;align-items:center;width:fit-content;padding:4px 10px;
+  border-radius:999px;background:var(--soft);color:var(--brand-dark);
+  font-size:12px;font-weight:800;margin-bottom:12px;
 }
-.proof-lead h2{color:#fff}
-.proof-lead p{color:rgba(255,255,255,.74);line-height:1.8;margin:12px 0 0}
-.proof-grid{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:14px;
+.plan-card h2{margin:0 0 6px;font-size:20px;font-weight:900;color:var(--ink)}
+.plan-sub{margin:0 0 14px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.plan-price{display:flex;align-items:baseline;gap:4px;margin:0 0 4px}
+.plan-price b{font-size:32px;font-weight:900;letter-spacing:-.02em;color:var(--ink)}
+.plan-price span{font-size:13.5px;color:var(--light);font-weight:700}
+.plan-tax{font-size:12.5px;color:var(--light);margin:0 0 16px}
+.plan-list{margin:0 0 20px;padding:0;list-style:none;display:grid;gap:8px}
+.plan-list li{font-size:13.5px;color:var(--muted);line-height:1.55;padding-left:16px;position:relative}
+.plan-list li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;border-radius:999px;background:var(--brand)}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;width:100%;
+  min-height:44px;padding:0 16px;border-radius:11px;border:1px solid transparent;
+  font-size:14.5px;font-weight:800;transition:all .15s;text-align:center;
 }
-.proof-card h3{margin:0 0 8px}
-.proof-card p{margin:0;color:var(--muted);line-height:1.72}
-.help-card{
-  text-decoration:none;
-  transition:transform .15s ease,border-color .15s ease;
+.btn-primary{
+  background:linear-gradient(135deg,#2563eb 0%,#3b82f6 100%);
+  color:#fff;box-shadow:0 8px 20px rgba(37,99,235,.22);
 }
-.help-card:hover{transform:translateY(-2px);border-color:#aac4ff}
-.help-card span{display:block;color:var(--muted);line-height:1.65}
-.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.faq p{margin:0;color:var(--muted);line-height:1.76}
-.notice{
-  background:#fff8e7;
-  border:1px solid #f6d894;
-  color:#61450b;
-  border-radius:var(--radius);
-  padding:18px 20px;
-  line-height:1.75;
+.btn-primary:hover{background:var(--brand-dark)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:#1e293b}
+.btn-outline{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-outline:hover{background:#f8fafc;border-color:#cbd5e1}
+
+.sec-head{margin-bottom:24px}
+.sec-head h2{margin:0 0 8px;font-size:26px;font-weight:900;letter-spacing:-.02em;color:var(--ink)}
+.sec-head p{margin:0;font-size:15px;color:var(--muted);line-height:1.7}
+
+.two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.service-card{
+  display:flex;flex-direction:column;justify-content:space-between;
+  padding:24px;border-radius:var(--radius);border:1px solid var(--line);
+  background:#fff;box-shadow:var(--shadow);
 }
-.blog-band{
-  display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
-  gap:14px;
+.service-card h3{margin:10px 0 8px;font-size:20px;font-weight:900;color:var(--ink)}
+.service-card p{margin:0 0 14px;font-size:14.5px;color:var(--muted);line-height:1.7}
+.service-card ul{margin:0 0 18px;padding-left:18px;color:var(--muted);font-size:14px;line-height:1.8}
+
+.steps-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:32px}
+.step-card{padding:20px;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+.step-num{
+  display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;
+  background:var(--soft);color:var(--brand-dark);font-size:13px;font-weight:900;margin-bottom:10px;
 }
-.blog-card{
-  min-height:150px;
-  text-decoration:none;
+.step-card h3{margin:0 0 6px;font-size:17px;font-weight:850}
+.step-card p{margin:0;font-size:14px;color:var(--muted);line-height:1.68}
+
+.guides-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.guide-card{
+  display:block;padding:18px 20px;border-radius:var(--radius);border:1px solid var(--line);
+  background:#fff;transition:border-color .15s,box-shadow .15s;
 }
-.blog-card small{
-  display:block;
-  margin-bottom:10px;
-  color:var(--brand);
-  font-weight:950;
+.guide-card:hover{border-color:#93c5fd;box-shadow:0 10px 24px rgba(37,99,235,.08)}
+.guide-card span{font-size:12.5px;font-weight:800;color:var(--brand-dark)}
+.guide-card strong{display:block;margin:6px 0 6px;font-size:17px;line-height:1.4}
+.guide-card p{margin:0;font-size:14px;color:var(--muted);line-height:1.65}
+
+.faq-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.faq-tab{
+  padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--muted);font-size:14px;font-weight:800;
 }
-.blog-card h3{margin:0 0 8px}
-.blog-card p{margin:0;color:var(--muted);line-height:1.65}
-.final{
-  background:#0f172a;
-  color:#fff;
-  border-radius:24px;
-  padding:28px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:18px;
+.faq-tab.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.faq-panel{display:none;gap:12px}
+.faq-panel.active{display:grid}
+.faq-item{
+  padding:18px 20px;border-radius:14px;border:1px solid var(--line);background:#fff;
 }
-.final p{color:rgba(255,255,255,.72);margin:8px 0 0;line-height:1.7}
-.footer{
-  padding:32px 0 96px;
-  color:var(--muted);
-  border-top:1px solid var(--line);
-  line-height:1.75;
-  font-size:.88rem;
-}
-.sticky{
-  position:fixed;
-  left:0;
-  right:0;
-  bottom:0;
-  z-index:60;
-  background:rgba(255,255,255,.95);
-  border-top:1px solid var(--line);
-  backdrop-filter:blur(16px);
-}
-.sticky-inner{
-  min-height:68px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:14px;
-}
-.sticky-text{font-weight:900;color:#293244}
-.sticky-actions{display:flex;gap:10px}
-.modal-mask{
-  position:fixed;
-  inset:0;
-  z-index:90;
-  display:none;
-  align-items:center;
-  justify-content:center;
-  padding:18px;
-  background:rgba(15,23,42,.58);
-}
-.modal-mask.show{display:flex}
-.modal{
-  width:min(560px,96vw);
-  max-height:86vh;
-  overflow:auto;
-  background:#fff;
-  border-radius:18px;
-  padding:22px;
-  box-shadow:var(--shadow);
-  outline:0;
-}
-.modal-head{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:14px}
-.modal-head h3{margin:0}
-.close{
-  width:36px;
-  height:36px;
-  border:1px solid var(--line);
-  border-radius:10px;
-  background:#fff;
-  cursor:pointer;
-}
-.modal-list{display:grid;gap:10px;margin:16px 0}
-.recharge-countdown{
-  margin:12px 0 0;
-  color:var(--brand-2);
-  font-weight:900;
-  text-align:center;
-}
-.recharge-warning{
-  margin:14px 0 0;
-  padding:14px 16px;
-  border:1px solid #fed7aa;
-  border-radius:12px;
-  background:#fff7ed;
-  color:#7c2d12;
-}
-.recharge-warning strong{
-  display:block;
-  margin-bottom:4px;
-  color:#9a3412;
-  font-size:16px;
-}
-.recharge-warning p{
-  margin:0;
-  line-height:1.65;
-}
-.recharge-warning p+p{
-  margin-top:7px;
-  font-weight:700;
-}
-.recharge-status-steps{
-  display:grid;
-  gap:7px;
-  margin:10px 0;
-}
-.recharge-status-steps span{
-  display:flex;
-  gap:8px;
-  align-items:baseline;
-  padding:8px 10px;
-  border-radius:9px;
-  background:rgba(255,255,255,.62);
-  line-height:1.45;
-}
-.recharge-status-steps b{flex:0 0 auto}
-.recharge-warning .recharge-repeat-note{line-height:1.55}
-.modal.night-mode .recharge-warning{
-  border-color:#fca5a5;
-  background:#fef2f2;
-  color:#7f1d1d;
-}
-.modal.night-mode .recharge-warning strong{color:#b91c1c}
-.night-ack{
-  display:flex;
-  align-items:flex-start;
-  gap:10px;
-  margin:14px 0 0;
-  padding:12px 14px;
-  border:1px solid #fecaca;
-  border-radius:12px;
-  background:#fff;
-  color:#7f1d1d;
-  font-weight:800;
-  line-height:1.55;
-  cursor:pointer;
-}
-.night-ack[hidden]{display:none}
-.night-ack input{
-  flex:0 0 auto;
-  width:18px;
-  height:18px;
-  margin:3px 0 0;
-  accent-color:#b91c1c;
-}
-.modal-option:disabled{
-  cursor:not-allowed;
-  opacity:.58;
-}
-.modal-option{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:12px;
-  width:100%;
-  padding:14px;
-  border:1px solid var(--line);
-  border-radius:12px;
-  background:#fafbfe;
-  cursor:pointer;
-  text-align:left;
+.faq-item summary{cursor:pointer;font-size:15.5px;font-weight:800;color:var(--ink);list-style:none}
+.faq-item p{margin:10px 0 0;font-size:14.5px;color:var(--muted);line-height:1.75}
+
+.site-footer{background:#fff;padding:28px 0 84px;font-size:13.5px;color:var(--light)}
+.footer-links{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:10px;font-weight:700;color:var(--muted)}
+.footer-links a:hover{color:var(--brand-dark)}
+
+.mobile-bar{
+  position:fixed;left:12px;right:12px;bottom:12px;z-index:45;display:none;
+  grid-template-columns:1fr 1fr;gap:10px;padding:10px;border-radius:14px;
+  background:rgba(255,255,255,.96);border:1px solid var(--line);
+  box-shadow:0 16px 36px rgba(15,23,42,.16);backdrop-filter:blur(12px);
 }
 .toast{
-  position:fixed;
-  left:50%;
-  bottom:88px;
-  transform:translateX(-50%);
-  z-index:110;
-  padding:11px 14px;
-  border-radius:12px;
-  background:rgba(15,23,42,.92);
-  color:#fff;
-  box-shadow:var(--shadow);
-  opacity:0;
-  transition:opacity .18s ease;
-  pointer-events:none;
+  position:fixed;left:50%;bottom:80px;z-index:60;transform:translateX(-50%);
+  padding:10px 16px;border-radius:10px;background:#0f172a;color:#fff;font-size:14px;font-weight:700;
+  opacity:0;pointer-events:none;transition:opacity .18s;
 }
 .toast.show{opacity:1}
-body.modal-open{overflow:hidden}
-@media(max-width:980px){
-  .hero-grid{grid-template-columns:1fr}
-  .grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .proof{grid-template-columns:1fr}
-  .blog-band{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+@media(max-width:1040px){.plans-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){
+  .nav{flex-wrap:wrap;padding:10px 0;gap:10px}
+  .nav-links{order:3;width:100%;overflow-x:auto}
+  .two-col,.steps-grid,.guides-grid{grid-template-columns:1fr}
 }
-@media(max-width:760px){
-  .wrap{width:min(100% - 28px,1160px)}
-  .nav{min-height:auto;align-items:flex-start;flex-direction:column;padding:14px 0}
-  .nav-links a:not(.nav-primary),.nav-links button:not(.nav-primary){display:none}
-  .hero-grid{padding:42px 0 34px}
-  .grid-3,.grid-4,.faq{grid-template-columns:1fr}
-  .metric-strip,.proof-grid,.blog-band{grid-template-columns:1fr}
-  .trust-row span{width:calc(50% - 5px);justify-content:center}
-  .final,.sticky-inner{align-items:stretch;flex-direction:column}
-  .sticky-actions{display:grid;grid-template-columns:1fr 1fr;width:100%}
-  .footer{padding-bottom:132px}
+@media(max-width:600px){
+  .plans-grid{grid-template-columns:1fr}
+  .mobile-bar{display:grid}
+}
+
+.proof-strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,240px);gap:14px;overflow-x:auto;padding-bottom:10px;scroll-snap-type:x mandatory}
+.proof-card{scroll-snap-align:start;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;box-shadow:var(--shadow)}
+.proof-card img{display:block;width:100%;height:260px;object-fit:cover;object-position:top}
+
+/* Mobile 390px hardening: prevent table overflow & topbar button crowding */
+@media(max-width:680px){
+  .article-main table, .article table{display:block!important;width:100%!important;overflow-x:auto!important;-webkit-overflow-scrolling:touch}
+}
+@media(max-width:480px){
+  .nav-actions{gap:6px!important}
+  .nav-wx,.nav-cta,.site-nav .nav-cta,.home{padding:7px 10px!important;font-size:12.5px!important}
+  .brand,.site-brand{font-size:16px!important;gap:7px!important}
 }
 </style>
 <script>
@@ -584,474 +241,369 @@ window._hmt = _hmt;
   s.parentNode.insertBefore(hm, s);
 })();
 </script>
-<script>
-(function () {
-  if (window.__jiageConversionTrackingLoaded) return;
-  window.__jiageConversionTrackingLoaded = true;
-
-  const VIRTUAL_BUY_PATHS = Object.freeze({
-    top: "/virtual/buy/top",
-    price: "/virtual/buy/price",
-    bottom: "/virtual/buy/bottom",
-  });
-
-  function clean(value, maxLength) {
-    return String(value || "").replace(/\s+/g, " ").trim().slice(0, maxLength || 100);
-  }
-
-  function classify(element, url) {
-    const signal = [
-      element.getAttribute("href"),
-      element.getAttribute("data-track"),
-      element.getAttribute("data-track-event"),
-      element.textContent,
-      url.hostname,
-      url.pathname,
-    ].join(" ").toLowerCase();
-
-    if (signal.includes("fe.dtyuedan.cn") || signal.includes("购买") || signal.includes("buy")) return "purchase_click";
-    if (signal.includes("/activate") || signal.includes("recharge-go") || signal.includes("激活") || signal.includes("兑换")) return "activate_click";
-    if (signal.includes("pro") || signal.includes("5x") || signal.includes("20x")) return "pro_consult_click";
-    if (element.hasAttribute("data-copy-wx") || signal.includes("微信") || signal.includes("咨询")) return "wechat_consult_click";
-    return "";
-  }
-
-  document.addEventListener("click", function (event) {
-    const element = event.target.closest("a, button, [role='button'], [data-copy-wx]");
-    if (!element) return;
-
-    let url;
-    try {
-      url = new URL(element.getAttribute("href") || window.location.href, window.location.href);
-    } catch (error) {
-      return;
-    }
-
-    const eventName = classify(element, url);
-    if (!eventName) return;
-
-    window._hmt = window._hmt || [];
-
-    if (eventName === "purchase_click") {
-      const virtualPath = VIRTUAL_BUY_PATHS[element.getAttribute("data-buy-position")];
-      if (virtualPath) {
-        window._hmt.push(["_trackPageview", virtualPath]);
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "ChatGPT Plus / Pro 充值质保怎么保？掉订阅和封号分别怎么处理？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "质保范围：保订阅，不保封号。充值失败 100% 全额退款；充值成功后 30 天内若出现订阅异常掉线（账号本身正常），按剩余天数比例退款或免费补够 30 天。封号属于 OpenAI 平台风控行为，不在质保赔付范围内。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "充值需要提供 ChatGPT 账号密码或邮箱验证码吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不需要。Plus 自助充值全程不索要账号密码与邮箱验证码，仅需本人登录官网后按订单页指引提交一次性临时会话凭证。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ChatGPT Plus / Pro 充值支持开发票和企业对公转账吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "支持。全部套餐均支持按 +5% 税点开具正规电子发票及企业对公银行账户付款，下单前添加微信 jiage01888 确认开票信息即可。"
       }
     }
-
-    window._hmt.push([
-      "_trackEvent",
-      "conversion",
-      eventName,
-      clean(`${window.location.pathname}|${element.textContent}`, 160),
-    ]);
-  }, true);
-})();
+  ]
+}
 </script>
+<script src="/assets/wx-widget.js?v=20261122wx2" defer></script>
+<style>.nav-actions{display:inline-flex;align-items:center;gap:8px}.nav-wx{display:inline-flex;align-items:center;justify-content:center;padding:8px 14px;border-radius:10px;border:1px solid #e2e8f0;background:#fff;color:#0f172a;font-size:13.5px;font-weight:800;white-space:nowrap;cursor:pointer}.nav-wx:hover{background:#f8fafc}</style>
 </head>
 <body>
 <header class="topbar">
   <nav class="wrap nav" aria-label="主导航">
-    <a class="brand" href="#top">
-      <span class="brand-mark">G</span>
-      <span><span class="brand-title">GPTC.cc</span><span class="brand-sub">嘉哥AI / 嘉哥GPT · GPT 充值升级</span></span>
-    </a>
+    <a class="brand" href="/"><span class="brand-dot">G</span><span>GPTC.cc · 嘉哥AI</span></a>
     <div class="nav-links">
-      <a href="#price">方案</a>
-      <a href="#guide">流程</a>
-      <a href="#proof">保障</a>
-      <a href="#help">教程</a>
-      <a href="#faq">FAQ</a>
-      <a href="/blog/">充值指南</a>
-      <a id="navRecharge" href="https://www.gptc.cc/activate/?source=gptc" rel="nofollow">进入充值中心</a>
-      <a class="nav-primary" id="navBuy" href="https://qfcc99.com/shop/jiage" target="_blank" rel="noopener" data-buy-position="top">充值 Plus</a>
+      <a href="#plans">套餐价目</a>
+      <a href="#services">发票与多模型</a>
+      <a href="#guides">充值指南</a>
+      <a href="#faq">售后与FAQ</a>
     </div>
+    <div class="nav-actions"><button class="nav-wx" type="button" data-copy-wx>微信咨询</button><a class="nav-cta" rel="noopener" target="_blank" href="https://qfcc99.com/shop/jiage">立即充值 Plus</a></div>
   </nav>
 </header>
 
-<main id="top">
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <span class="label">嘉哥AI / 嘉哥GPT · ChatGPT Plus / Pro 充值升级</span>
-        <h1>GPT充值，5分钟完成</h1>
-        <p class="lead">开通到你自己的账号，微信 / 支付宝可付款。无需信用卡，不用给密码。</p>
-        <p class="service-note">Plus 先买激活码再激活；Pro / 其他需求先加微信。大部分订单5分钟内完成，特殊情况人工处理。</p>
-        <div class="hero-actions">
-          <div class="hero-primary-actions">
-            <a class="btn btn-primary buy-btn" href="https://qfcc99.com/shop/jiage" target="_blank" rel="noopener" data-buy-position="top">立即充值 Plus</a>
-            <a class="btn btn-outline recharge-btn" href="https://www.gptc.cc/activate/?source=gptc" rel="nofollow">已购买激活码去激活</a>
-          </div>
-          <button class="btn btn-soft copy-btn" type="button">Pro / 其他 AI 咨询</button>
-        </div>
-        <div class="hero-tip">先买激活码，再去充值中心激活。</div>
-        <div class="trust-row">
-          <span>支付宝 / 微信</span>
-          <span>无需信用卡</span>
-          <span>无需提供密码</span>
-          <span>30天质保协助</span>
-          <span>发票 / 对公可咨询</span>
-        </div>
-        <div class="metric-strip" aria-label="服务数据">
-          <div class="metric"><strong>2300+</strong><span>累计协助用户充值 GPT</span></div>
-          <div class="metric"><strong>5分钟</strong><span>大部分正常订单完成</span></div>
-          <div class="metric"><strong>9:00-23:00</strong><span>客服在线处理咨询</span></div>
+<main>
+  <section class="hero-zone" id="plans">
+    <div class="wrap">
+      <div class="hero-head">
+        <h1>GPT充值，5 分钟完成原号直充</h1>
+        <p>支持 <strong>ChatGPT Plus / Pro 100 / Pro 200 / Pro 500</strong> 正规美元卡充值到你自己的账号。微信 / 支付宝付款，<strong>无需海外信用卡与账号密码</strong>，支持 +5% 正规电子发票与对公转账。</p>
+        <div class="trust-strip">
+          <span><i></i>2025年7月稳定运营至今</span>
+          <span><i></i>充自己原账号 · 不索要密码</span>
+          <span><i></i>失败全额退 · 30 天订阅保障</span>
         </div>
       </div>
-      <aside class="price-card" aria-label="ChatGPT Plus 价格">
-        <div class="price-top">
-          <strong>Plus 月度充值服务</strong>
-          <span class="tag">当前可下单</span>
-        </div>
-        <div class="price">¥188<small>/月</small></div>
-        <p class="note">价格包含支付通道、汇率、系统处理和售后协助成本。充值到你自己的账号，不卖共享号或成品号，最终以购买页显示为准。</p>
-        <a class="btn btn-primary full buy-btn" href="https://qfcc99.com/shop/jiage" target="_blank" rel="noopener" data-buy-position="price">立即充值 Plus</a>
-        <a class="mini-link" href="#guide">查看充值教程</a>
-        <div class="quick-list">
-          <div class="quick-item"><span class="num">1</span><span><strong>付款购买</strong><br><span class="muted">支持支付宝、微信。</span></span></div>
-          <div class="quick-item"><span class="num">2</span><span><strong>进入充值中心</strong><br><span class="muted">按页面提示填写自己的账号信息。</span></span></div>
-          <div class="quick-item"><span class="num">3</span><span><strong>售后兜底</strong><br><span class="muted">异常先保留截图，再联系人工处理。</span></span></div>
-        </div>
-      </aside>
-    </div>
-  </section>
 
-  <section class="section" id="price">
-    <div class="wrap">
-      <h2>按你的需求选择方案</h2>
-      <p class="section-desc">Plus 适合直接自助下单；Pro 和企业类需求更建议先确认账号状态，避免反复支付和试错。</p>
-      <div class="grid-3">
-        <article class="card plan main">
+      <div class="plans-grid">
+        <article class="plan-card featured">
           <div>
-            <span class="solution-tag">自助最快</span>
-            <h3>ChatGPT Plus 月度充值</h3>
-            <p class="muted">适合已有 ChatGPT 账号，需要开通或续费 Plus 的用户。先购买激活码，再进入 GPTC 站内充值中心按提示操作。</p>
-            <div class="plan-price">¥188 <small>/月</small></div>
+            <span class="plan-badge">个人主力 · 自助秒充</span>
+            <h2>ChatGPT Plus</h2>
+            <p class="plan-sub">适合日常问答、办公写作、翻译及轻度代码辅助。</p>
+            <p class="plan-price"><b>¥188</b><span>/ 月</span></p>
+            <p class="plan-tax">开票 +5%：¥198 / 月</p>
+            <ul class="plan-list">
+              <li><strong>微信 / 支付宝</strong>下单，购买后按订单页提示自助充值</li>
+              <li>直接充值到你自己的 ChatGPT 账号</li>
+              <li>无需提供账号密码，1–3 分钟完成</li>
+              <li>30 天订阅保障（掉订阅按比例退或补）</li>
+            </ul>
           </div>
-          <a class="btn btn-primary full buy-btn" href="https://qfcc99.com/shop/jiage" target="_blank" rel="noopener" data-buy-position="price">立即充值 Plus</a>
+          <a class="btn btn-primary" rel="noopener" target="_blank" href="https://qfcc99.com/shop/jiage">立即充值 Plus（¥188）</a>
         </article>
-        <article class="card plan accent">
+
+        <article class="plan-card">
           <div>
-            <span class="solution-tag">先确认更稳</span>
-            <h3>ChatGPT Pro 100 / Pro 200</h3>
-            <p class="muted">Pro 100 为 ¥880/月，Pro 200 为 ¥1580/月。适合想从 Plus 升级 Pro、已有 iOS 订阅，或不确定账号状态的用户，建议先沟通再处理。</p>
-            <div class="plan-price">¥880 / ¥1580 <small>/月</small></div>
+            <span class="plan-badge">进阶开发 · 微信直办</span>
+            <h2>ChatGPT Pro 100</h2>
+            <p class="plan-sub">适合 Plus 额度不够、高频使用推理与 Codex 的用户。</p>
+            <p class="plan-price"><b>¥880</b><span>/ 月</span></p>
+            <p class="plan-tax">开票 +5%：¥924 / 月</p>
+            <ul class="plan-list">
+              <li>原账号升级，保留历史对话与项目上下文</li>
+              <li>先核对当前订阅状态（含 iOS 订阅防冲突）</li>
+              <li>支持正规电子发票与企业对公转账</li>
+              <li>一对一人工对接，30 天订阅保障</li>
+            </ul>
           </div>
-          <button class="btn btn-outline full copy-btn" type="button">复制微信咨询</button>
+          <button class="btn btn-navy" type="button" data-copy-wx>复制微信办理（jiage01888）</button>
         </article>
-        <article class="card plan">
+
+        <article class="plan-card">
           <div>
-            <span class="solution-tag">可对接</span>
-            <h3>Claude / Grok / 发票对公</h3>
-            <p class="muted">其他 AI 会员、企业采购、发票和对公付款需求，可以先把主体、税点、开票方式和交付时间确认清楚。</p>
-            <div class="plan-price">按需 <small>沟通</small></div>
+            <span class="plan-badge">重度科研 / 研发</span>
+            <h2>ChatGPT Pro 200</h2>
+            <p class="plan-sub">适合全天高频 Codex 开发、长任务重构与深度研究。</p>
+            <p class="plan-price"><b>¥1,580</b><span>/ 月</span></p>
+            <p class="plan-tax">开票 +5%：¥1,659 / 月</p>
+            <ul class="plan-list">
+              <li>原账号稳定直充，支持按月长期续费</li>
+              <li>优先处理研发/团队账号升级与异常排查</li>
+              <li>支持 +5% 正规发票与企业对公打款</li>
+              <li>30 天订阅保障，人工全程跟进</li>
+            </ul>
           </div>
-          <button class="btn btn-outline full copy-btn" type="button">复制微信咨询</button>
+          <button class="btn btn-navy" type="button" data-copy-wx>复制微信办理（jiage01888）</button>
+        </article>
+
+        <article class="plan-card">
+          <div>
+            <span class="plan-badge">机构 / 顶级并发</span>
+            <h2>ChatGPT Pro 500</h2>
+            <p class="plan-sub">适合重度自动化工作流与企业核心研发主力账号。</p>
+            <p class="plan-price"><b>¥3,880</b><span>/ 月</span></p>
+            <p class="plan-tax">开票 +5%：¥4,074 / 月</p>
+            <ul class="plan-list">
+              <li>专人对接，确认账号状态后安排直充</li>
+              <li>支持多账号批量续费与汇总开票</li>
+              <li>支持企业对公银行账户转账</li>
+              <li>30 天订阅保障与续费提醒</li>
+            </ul>
+          </div>
+          <button class="btn btn-navy" type="button" data-copy-wx>复制微信办理（jiage01888）</button>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="section" id="guide">
+  <section class="zone-white section" id="proof">
     <div class="wrap">
-      <h2>Plus 充值流程</h2>
-      <p class="section-desc">整个流程尽量让用户自己可控：不用给账号密码，也不用把信用卡信息交给别人。</p>
-      <div class="grid-4 flow">
-        <article class="card"><h3>确认账号</h3><p class="muted">先确认自己的 ChatGPT 账号可以正常登录。</p></article>
-        <article class="card"><h3>购买激活码</h3><p class="muted">先购买 Plus 激活码，在购买页完成支付宝或微信付款。</p></article>
-        <article class="card"><h3>进入充值中心</h3><p class="muted">进入 GPTC 站内充值中心，按页面提示填写自己的账号信息。</p></article>
-        <article class="card"><h3>验收售后</h3><p class="muted">回到 ChatGPT 查看会员状态；异常时保留订单和截图联系客服。</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="proof">
-    <div class="wrap proof">
-      <div class="proof-lead">
-        <h2>比低价更重要的是稳定和售后</h2>
-        <p>GPT 充值真正麻烦的地方，不只是付款，而是账号状态、订阅冲突、风控、售后能不能找到人。嘉哥AI / 嘉哥GPT 从 2025 年 7 月开始做这类服务，累计帮 2300+ 用户处理过 GPT 充值，更重视长期稳定和异常兜底。</p>
-      </div>
-      <div class="proof-grid">
-        <article class="card proof-card"><h3>不用提供密码</h3><p>Plus 在 GPTC 站内充值中心按页面提示处理，尽量减少敏感信息暴露。</p></article>
-        <article class="card proof-card"><h3>不用准备信用卡</h3><p>支持支付宝和微信付款，适合没有海外卡或直付失败的用户。</p></article>
-        <article class="card proof-card"><h3>30天质保处理</h3><p>订阅异常、掉订阅或账号问题，按实际情况协助处理或按使用天数售后。</p></article>
-        <article class="card proof-card"><h3>可咨询发票对公</h3><p>企业采购、开票、对公付款和其他 AI 会员需求，先联系微信确认。</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="help">
-    <div class="wrap">
-      <h2>充值前，可以先看这些教程</h2>
-      <p class="section-desc">这里整理常见支付、充值和售后问题，方便你在下单前先判断自己的情况。</p>
-      <div class="blog-band">
-        <a class="card blog-card" href="/blog/chatgpt-plus-zhifu-shibai.html"><small>支付失败</small><h3>ChatGPT Plus 支付失败怎么办？</h3><p>适合遇到扣款、页面报错、无法付款的用户。</p></a>
-        <a class="card blog-card" href="/blog/chatgpt-plus-yinhangka-bei-ju.html"><small>银行卡被拒</small><h3>Your card was declined 怎么处理？</h3><p>解释银行卡、地区、风控和替代处理方式。</p></a>
-        <a class="card blog-card" href="/blog/chatgpt-plus-xufei-shibai.html"><small>续费失败</small><h3>Plus 到期或续费失败怎么恢复？</h3><p>先看账号订阅状态，再判断是否需要重新充值。</p></a>
-        <a class="card blog-card" href="/blog/upgrade-guide-fast.html"><small>充值教程</small><h3>GPT 充值升级流程说明</h3><p>下单、进入充值中心、到账、售后这些步骤一次讲清楚。</p></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="faq">
-    <div class="wrap">
-      <h2>常见问题</h2>
-      <p class="section-desc">充值前可以先看这几个问题。</p>
-      <div class="faq">
-        <article class="card"><h3>GPTC 是官网吗？</h3><p>不是。本站为第三方数字服务平台，与 OpenAI 或 ChatGPT 官方无隶属关系。</p></article>
-        <article class="card"><h3>只支持 Plus 吗？</h3><p>不是。Plus 可直接自助下单；ChatGPT Pro、Claude、Grok、发票和对公需求，建议先联系人工确认。</p></article>
-        <article class="card"><h3>需要提供账号密码吗？</h3><p>不需要。Plus 按 GPTC 站内充值中心页面提示操作，尽量避免把账号密码交给别人。</p></article>
-        <article class="card"><h3>需要我准备信用卡吗？</h3><p>不需要。购买页支持支付宝和微信付款，适合没有海外信用卡或官网直付失败的用户。</p></article>
-        <article class="card"><h3>没到账或掉订阅怎么办？</h3><p>先不要重复付款，保留订单、激活码和账号状态截图，联系客服按实际情况处理。</p></article>
-        <article class="card"><h3>为什么比官网价格高？</h3><p>费用包含支付通道、汇率、系统处理、风控排查和售后协助成本，买的是省心和有人兜底。</p></article>
-      </div>
-      <div class="section" style="padding-bottom:0">
-        <div class="notice">提示：如果你已经购买激活码，请直接点击“进入充值中心”。如果账号里还有 iOS Plus 订阅、想升级 Pro，或当前订阅状态看不懂，建议先加微信确认，不要反复下单试错。</div>
-      </div>
-      <div class="final">
+      <div class="sec-head" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;">
         <div>
-          <h2 style="margin:0">GPT充值，5分钟完成</h2>
-          <p>Plus 可直接购买激活码；Pro 100 ¥880/月、Pro 200 ¥1580/月，特殊账号状态先联系嘉哥AI / 嘉哥GPT确认更稳。</p>
+          <h2>真实交付与老客续费记录</h2>
+          <p>2025年7月稳定运营至今，隐私信息已做脱敏遮挡。</p>
         </div>
-        <div class="hero-actions" style="margin:0">
-          <a class="btn btn-primary buy-btn" href="https://qfcc99.com/shop/jiage" target="_blank" rel="noopener" data-buy-position="bottom">立即充值 Plus</a>
-          <button class="btn btn-outline copy-btn" type="button" style="color:#fff;border-color:rgba(255,255,255,.28);background:transparent">联系客服</button>
+        <button class="btn btn-outline" type="button" data-copy-wx style="width:auto;min-height:38px;font-size:13.5px;">查看更多记录 / 加微信核验 →</button>
+      </div>
+      <div class="proof-strip">
+        <div class="proof-card"><img src="/assets/proof-1.jpg" alt="ChatGPT Plus 充值成功交付记录 1" loading="lazy" decoding="async"></div>
+        <div class="proof-card"><img src="/assets/proof-2.jpg" alt="ChatGPT Plus 充值成功交付记录 2" loading="lazy" decoding="async"></div>
+        <div class="proof-card"><img src="/assets/proof-3.jpg" alt="ChatGPT Pro 老客续费交付记录 3" loading="lazy" decoding="async"></div>
+        <div class="proof-card"><img src="/assets/proof-4.jpg" alt="ChatGPT Plus 充值成功交付记录 4" loading="lazy" decoding="async"></div>
+        <div class="proof-card"><img src="/assets/proof-5.jpg" alt="ChatGPT Pro 升级交付记录 5" loading="lazy" decoding="async"></div>
+        <div class="proof-card"><img src="/assets/proof-6.jpg" alt="ChatGPT 老客复购交付记录 6" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="zone-gray section" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>企业开票对公 &amp; 多模型扩展支持</h2>
+        <p>除个人 Plus 自助充值外，同步承接企业报销采购与 Gemini / Grok 订阅充值。</p>
+      </div>
+      <div class="two-col">
+        <article class="service-card">
+          <div>
+            <span class="plan-badge">企业采购 / 职场报销</span>
+            <h3>正规电子发票（+5%）与对公转账</h3>
+            <p>全部 ChatGPT Plus / Pro 套餐及多模型服务均支持按 <strong>+5% 税点</strong>开具正规电子发票，并支持企业对公账户付款。</p>
+            <ul>
+              <li>Plus 含票 ¥198 / Pro 100 含票 ¥924 / Pro 200 含票 ¥1,659 / Pro 500 含票 ¥4,074</li>
+              <li>团队多账号采购支持合并开具一张发票，便于财务统一报销</li>
+              <li>微信核对开票抬头与金额后办理，电子票直发邮箱</li>
+            </ul>
+          </div>
+          <button class="btn btn-navy" type="button" data-copy-wx>加微信办理开票 / 对公（jiage01888）</button>
+        </article>
+
+        <article class="service-card">
+          <div>
+            <span class="plan-badge">多模型加购</span>
+            <h3>Gemini / Grok 海外银行卡自助充值</h3>
+            <p>已有 ChatGPT 订阅、同时需要使用 <strong>Gemini</strong> 或 <strong>Grok</strong> 的用户，可按官方美元档位同比例开通。</p>
+            <ul>
+              <li>提供对应档位的正规海外银行卡，绑定到你自己的账号自助充值</li>
+              <li>全程无需提供账号密码，透明按官方美元档位同比例收费</li>
+              <li>同样支持 +5% 开具正规电子发票与企业对公转账</li>
+            </ul>
+          </div>
+          <button class="btn btn-navy" type="button" data-copy-wx>加微信咨询 Gemini / Grok（jiage01888）</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="zone-white section" id="guides">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Plus 自助充值 3 步流程</h2>
+        <p>确认官网未重复扣款后，按以下 3 步即可完成升级，通常 1–3 分钟到账。</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-num">1</span>
+          <h3>下单获取激活码</h3>
+          <p>点击「立即充值 Plus」，使用微信或支付宝付款（¥188/月），付款完成后订单页即时发货。</p>
         </div>
+        <div class="step-card">
+          <span class="step-num">2</span>
+          <h3>按订单页提示自助充值</h3>
+          <p>登录你自己的 ChatGPT 账号，按发货页指引提交一次性临时会话凭证，无需告知任何人密码。</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">3</span>
+          <h3>原号生效 + 30 天保障</h3>
+          <p>约 1–3 分钟自动升级完成，刷新官网即可使用 Plus；充值失败全额退，掉订阅按天退或补。</p>
+        </div>
+      </div>
+
+      <div class="sec-head" style="margin-top:12px;">
+        <h2>热门充值排查与避坑指南</h2>
+        <p>遇到苹果礼品卡失败、支付宝付款受阻或银行卡被拒，先看对应指南再操作。</p>
+      </div>
+      <div class="guides-grid">
+        <a class="guide-card" href="/blog/apple-ios-giftcard-gpt-recharge.html">
+          <span>iOS / 礼品卡专区</span>
+          <strong>苹果 iOS / 礼品卡充值 ChatGPT Plus 失败怎么办？避坑指南</strong>
+          <p>拆解美区 Apple ID 礼品卡充值被拒、扣款未到账与 iOS 订阅冲突的处理方法。</p>
+        </a>
+        <a class="guide-card" href="/blog/alipay-wechat-chatgpt-plus.html">
+          <span>国内支付专区</span>
+          <strong>支付宝 / 微信怎么充值 ChatGPT Plus？无需海外信用卡方案</strong>
+          <p>汇总国内用户不用办海外信用卡、不用折腾虚拟卡的稳定开通步骤。</p>
+        </a>
+        <a class="guide-card" href="/blog/chatgpt-plus-pro-price.html">
+          <span>价格与报销</span>
+          <strong>ChatGPT Plus / Pro 一个月多少钱？2026 价格与含票对照表</strong>
+          <p>对比官方美元价、国内实付成本、4 档套餐区别及企业 +5% 报销含票价。</p>
+        </a>
+        <a class="guide-card" href="/blog/">
+          <span>全部指南</span>
+          <strong>查看全部支付失败、银行卡被拒与续费排查文章 →</strong>
+          <p>包含 card declined、已扣款未到账、自动续费失败等完整排查文档。</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="zone-gray section" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题与质保范围</h2>
+        <p>下单前集中确认质保条款、常见封号原因、账号安全与开票规则。</p>
+      </div>
+      <div class="faq-tabs" role="tablist">
+        <button class="faq-tab active" type="button" data-tab="warranty">售后与封号说明</button>
+        <button class="faq-tab" type="button" data-tab="security">账号与安全</button>
+        <button class="faq-tab" type="button" data-tab="billing">开票与续费</button>
+      </div>
+
+      <div class="faq-panel active" data-panel="warranty">
+        <details class="faq-item" open>
+          <summary>质保怎么保？掉订阅和封号分别怎么处理？</summary>
+          <p><strong>质保范围：保订阅，不保封号。</strong>充值失败 100% 全额退款；充值成功后 30 天内若出现订阅异常掉线（账号本身正常），按剩余天数比例退款，或免费补够 30 天。封号属于 OpenAI 平台风控行为，不在质保赔付范围内。</p>
+        </details>
+        <details class="faq-item">
+          <summary>正规充值能保证 100% 不封号吗？常见封号原因有哪些？</summary>
+          <p><strong>正规美元卡充值可以显著降低因支付黑卡/拒付导致的封号概率，但无法 100% 避免用户自身滥用或 OpenAI 平台风控引发的封号。</strong>常见封号原因主要有 4 类：① 频繁切换多国网络节点或使用高风险共享 IP；② 多人共享账号、多地并发登录或脚本高频调用；③ 账号历史上绑定过黑卡、拒付卡或低价共享成品号；④ 批量生成违反 OpenAI 安全政策的内容。</p>
+        </details>
+      </div>
+
+      <div class="faq-panel" data-panel="security">
+        <details class="faq-item" open>
+          <summary>充值需要把 ChatGPT 密码或邮箱验证码发给你们吗？</summary>
+          <p><strong>不需要。</strong>Plus 自助充值全程不索要账号密码与邮箱验证码；仅需你本人在登录官网后按发货页指引提交一次性临时会话凭证，用于识别当前账号并完成正规订阅扣款。</p>
+        </details>
+        <details class="faq-item">
+          <summary>如果官网已经扣款但账号仍是 Free，能直接在这里再买一次吗？</summary>
+          <p><strong>先不要重复下单。</strong>请先确认是否登错了登录方式（Apple / Google / 邮箱密码），并查看银行记录是否为预授权冻结。排查步骤可看 <a href="/blog/gpt-chongzhi-budaozhang.html" style="color:#1d4ed8;text-decoration:underline;">GPT 充值不到账排查指南</a>。</p>
+        </details>
+      </div>
+
+      <div class="faq-panel" data-panel="billing">
+        <details class="faq-item" open>
+          <summary>如何申请正规电子发票或企业对公转账？</summary>
+          <p>所有套餐均支持按 <strong>+5% 税点</strong>开具正规电子发票及企业对公付款。下单前添加微信 <strong>jiage01888</strong> 确认套餐、数量与开票信息即可办理。</p>
+        </details>
+        <details class="faq-item">
+          <summary>之前在苹果 App Store 开过 Plus，升级 Pro 需要注意什么？</summary>
+          <p>苹果内购与网页端订阅通道不同，直接操作可能产生订阅冲突。建议先看 <a href="/blog/apple-ios-giftcard-gpt-recharge.html" style="color:#1d4ed8;text-decoration:underline;">苹果 iOS 充值避坑指南</a> 或加微信核对到期状态后再升级。</p>
+        </details>
       </div>
     </div>
   </section>
 </main>
 
-<footer class="footer">
+<footer class="site-footer">
   <div class="wrap">
-    <strong>GPTC.cc · 嘉哥AI / 嘉哥GPT</strong><br>
-    GPTC.cc 是嘉哥GPT 的激活中心与教程站。嘉哥GPT 由嘉哥（嘉哥AI）创立并运营。<br>
-    本站为第三方数字服务平台，与 OpenAI、ChatGPT 官方无任何隶属关系。页面中提及的产品名称仅用于说明服务适配对象。
+    <div class="footer-links">
+      <a href="/">GPTC.cc 首页</a>
+      <a rel="noopener" target="_blank" href="https://qfcc99.com/shop/jiage">立即充值 Plus</a>
+      <a href="/gpt-chongzhi/">GPT充值指南</a>
+      <a href="/blog/">全部排查文章</a>
+      <a href="/blog/chatgpt-plus-pro-price.html">套餐价格表</a>
+    </div>
+    <p style="margin:0;">声明：GPTC.cc（嘉哥AI）为第三方信息与充值协助服务网站，并非 OpenAI 或 ChatGPT 官方网站。客服微信：jiage01888（9:00–23:00）。</p>
   </div>
 </footer>
 
-<div class="sticky">
-  <div class="wrap sticky-inner">
-    <div class="sticky-text">Plus ¥188/月起 ｜ Pro ¥880/¥1580 ｜ 发票/对公可咨询 ｜ 微信 <strong id="wxid">jiage01888</strong></div>
-    <div class="sticky-actions">
-      <a class="btn btn-primary buy-btn" href="https://qfcc99.com/shop/jiage" target="_blank" rel="noopener" data-buy-position="bottom">充值 Plus</a>
-      <button class="btn btn-outline copy-btn" type="button">复制微信</button>
+<div class="mobile-bar" aria-label="移动端快捷操作">
+  <a class="btn btn-primary" rel="noopener" target="_blank" href="https://qfcc99.com/shop/jiage">立即充值 Plus</a>
+  <button class="btn btn-navy" type="button" data-copy-wx>复制微信咨询</button>
+</div>
+<div id="wxQrModal" role="dialog" aria-modal="true" style="position:fixed;inset:0;z-index:999;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(15,23,42,.55);backdrop-filter:blur(4px);">
+  <div style="width:min(380px,100%);background:#fff;border-radius:18px;padding:24px;box-shadow:0 24px 60px rgba(15,23,42,.24);text-align:center;">
+    <div style="display:inline-flex;padding:4px 12px;border-radius:999px;background:#eff6ff;color:#1d4ed8;font-size:12px;font-weight:800;margin-bottom:8px;">嘉哥AI 人工对接</div>
+    <h3 style="margin:0 0 6px;font-size:20px;font-weight:900;color:#0f172a;">扫码添加嘉哥微信</h3>
+    <p style="margin:0 0 14px;font-size:13.5px;color:#475569;line-height:1.6;">Pro 100/200/500、企业开票（+5%）、对公转账与 Gemini/Grok 一对一办理（9:00–23:00）。</p>
+    <img src="/assets/wx-contact.jpg" alt="嘉哥AI 微信二维码 jiage01888" style="width:210px;max-width:100%;height:auto;border-radius:12px;border:1px solid #e2e8f0;display:block;margin:0 auto 12px;">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-radius:12px;background:#f8fafc;border:1px solid #e2e8f0;margin-bottom:12px;">
+      <div style="text-align:left;"><div style="font-size:11.5px;color:#64748b;">微信号</div><strong style="font-size:16px;color:#0f172a;">jiage01888</strong></div>
+      <button type="button" id="wxQrCopyBtn" style="padding:8px 14px;border-radius:9px;border:0;background:linear-gradient(135deg,#2563eb 0%,#3b82f6 100%);color:#fff;font-size:13px;font-weight:800;cursor:pointer;">复制微信号</button>
     </div>
+    <button type="button" id="wxQrCloseBtn" style="width:100%;padding:10px;border-radius:10px;border:1px solid #e2e8f0;background:#fff;color:#475569;font-size:14px;font-weight:700;cursor:pointer;">关闭</button>
   </div>
 </div>
-
-<div class="modal-mask" id="rechargeModal" aria-hidden="true">
-  <div class="modal" role="dialog" aria-labelledby="rechargeTitle" tabindex="-1">
-    <div class="modal-head">
-      <h3 id="rechargeTitle">进入激活系统前，请先确认</h3>
-      <button class="close" id="closeRecharge" type="button" aria-label="关闭">×</button>
-    </div>
-    <div class="recharge-warning" role="note" aria-label="避免重复充值提醒">
-      <div id="dayRechargeWarning">
-        <strong>未到账，先查卡密状态</strong>
-        <div class="recharge-status-steps">
-          <span><b>处理中</b>继续等待，不代表失败</span>
-          <span><b>已使用但未到账</b>刷新账号或联系客服</span>
-          <span><b>充值过程中</b>保持 GPT 页面打开并保持登录，否则可能失败</span>
-        </div>
-        <p class="recharge-repeat-note">结果确认前，不要提交第二张卡密。重复充值可能消耗两张卡密，但有效期不会叠加，仍只有一个月。</p>
-      </div>
-      <div id="nightRechargeWarning" hidden>
-        <strong>夜间可能延迟到账</strong>
-        <div class="recharge-status-steps">
-          <span><b>正在处理</b>夜间可能排队，请继续等待</span>
-          <span><b>客服时间</b>9:00—23:00，未到账请上班后核查</span>
-          <span><b>充值过程中</b>保持 GPT 页面打开并保持登录，否则可能失败</span>
-        </div>
-        <p class="recharge-repeat-note">结果确认前，不要在任何平台提交第二张卡密。重复充值可能消耗两张卡密，但有效期不叠加；已消耗卡密无法退款。</p>
-      </div>
-    </div>
-    <label class="night-ack" id="nightRechargeAckRow" hidden>
-      <input id="nightRechargeAck" type="checkbox">
-      <span>我已知晓：夜间未到账需要等人工核实，不购买或提交第二张卡密。</span>
-    </label>
-    <div class="modal-list">
-      <button class="modal-option rs-option" data-url="https://www.gptc.cc/activate/?source=gptc" id="rechargeEnterBtn" type="button"><span><strong id="rechargeEnterTitle">我已了解，进入激活系统</strong><br><span class="muted" id="rechargeEnterDesc">先查卡密状态，未确认结果前不提交第二张卡密</span></span><span class="tag">进入</span></button>
-    </div>
-    <button class="btn btn-outline" id="cancelRecharge" type="button">暂不进入</button>
-  </div>
-</div>
-
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 (function(){
-  const RECHARGE_URL = 'https://www.gptc.cc/activate/?source=gptc';
-  const WX_ID = (document.getElementById('wxid')?.textContent || 'jiage01888').trim();
-  const $ = (sel, root=document) => root.querySelector(sel);
-  const $$ = (sel, root=document) => Array.from(root.querySelectorAll(sel));
-  const NIGHT_START_HOUR = 23;
-  const DAY_START_HOUR = 9;
-  const NIGHT_GATE_SECONDS = 3;
-  const NIGHT_PREVIEW = new URLSearchParams(window.location.search).get('preview') === 'night';
-  let rechargeTargetUrl = RECHARGE_URL;
-  let rechargeNavigated = false;
-  let nightMode = null;
-  let nightGateTimer = null;
-  let nightGateRemaining = 0;
-  let nightDelayPassed = false;
-
-  function openNew(url){ window.open(url, '_blank', 'noopener'); }
-  function getBeijingHour(){
-    const hourPart = new Intl.DateTimeFormat('en-GB',{
-      timeZone:'Asia/Shanghai',
-      hour:'2-digit',
-      hourCycle:'h23'
-    }).formatToParts(new Date()).find(part=>part.type === 'hour');
-    return Number(hourPart?.value || 0);
+  const WX = 'jiage01888';
+  const toast = document.getElementById('toast');
+  let timer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(()=>toast.classList.remove('show'), 2600);
   }
-  function shouldUseNightMode(){
-    if(NIGHT_PREVIEW) return true;
-    const hour = getBeijingHour();
-    return hour >= NIGHT_START_HOUR || hour < DAY_START_HOUR;
+  function copyWx(){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(WX).then(()=>showToast('已复制微信号：' + WX + '，请打开微信添加')).catch(()=>fallback());
+    } else { fallback(); }
   }
-  function showToast(text){
-    const el = $('#toast');
-    if(!el) return;
-    el.textContent = text;
-    el.classList.add('show');
-    clearTimeout(window.__toastTimer);
-    window.__toastTimer = setTimeout(()=>el.classList.remove('show'), 1500);
+  function fallback(){
+    const ta = document.createElement('textarea');
+    ta.value = WX; document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast('已复制微信号：' + WX + '，请打开微信添加'); }
+    catch{ showToast('微信号：' + WX); }
+    document.body.removeChild(ta);
   }
-  async function copyWx(){
-    try{
-      if(navigator.clipboard && navigator.clipboard.writeText){
-        await navigator.clipboard.writeText(WX_ID);
-      }else{
-        const ta = document.createElement('textarea');
-        ta.value = WX_ID;
-        ta.style.position = 'fixed';
-        ta.style.left = '-9999px';
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand('copy');
-        ta.remove();
-      }
-      showToast('已复制微信：' + WX_ID);
-    }catch(e){
-      showToast('复制失败，请手动复制：' + WX_ID);
-    }
-  }
-  function updateNightGate(){
-    const enterBtn = $('#rechargeEnterBtn');
-    const enterTitle = $('#rechargeEnterTitle');
-    const ack = $('#nightRechargeAck');
-    if(!enterBtn || !enterTitle) return;
-    if(!nightMode){
-      enterBtn.disabled = false;
-      enterTitle.textContent = '我已了解，进入激活系统';
-      return;
-    }
-    const checked = Boolean(ack?.checked);
-    enterBtn.disabled = !(nightDelayPassed && checked);
-    if(!nightDelayPassed){
-      enterTitle.textContent = '请先阅读夜间提醒（' + nightGateRemaining + '秒）';
-    }else if(!checked){
-      enterTitle.textContent = '请勾选确认后继续';
-    }else{
-      enterTitle.textContent = '我已了解风险，继续进入激活系统';
-    }
-  }
-  function resetNightGate(){
-    if(nightGateTimer){
-      clearInterval(nightGateTimer);
-      nightGateTimer = null;
-    }
-    const ack = $('#nightRechargeAck');
-    if(ack) ack.checked = false;
-    if(!nightMode){
-      nightDelayPassed = true;
-      updateNightGate();
-      return;
-    }
-    nightDelayPassed = false;
-    nightGateRemaining = NIGHT_GATE_SECONDS;
-    updateNightGate();
-    nightGateTimer = setInterval(()=>{
-      nightGateRemaining -= 1;
-      if(nightGateRemaining <= 0){
-        clearInterval(nightGateTimer);
-        nightGateTimer = null;
-        nightDelayPassed = true;
-      }
-      updateNightGate();
-    },1000);
-  }
-  function applyRechargeTimeMode(){
-    const nextNightMode = shouldUseNightMode();
-    const modeChanged = nightMode !== nextNightMode;
-    nightMode = nextNightMode;
-    const dialog = $('#rechargeModal .modal');
-    dialog?.classList.toggle('night-mode',nightMode);
-    const title = $('#rechargeTitle');
-    if(title) title.textContent = nightMode ? '当前为夜间时段，请先确认' : '进入激活系统前，请先确认';
-    const dayWarning = $('#dayRechargeWarning');
-    const nightWarning = $('#nightRechargeWarning');
-    const ackRow = $('#nightRechargeAckRow');
-    if(dayWarning) dayWarning.hidden = nightMode;
-    if(nightWarning) nightWarning.hidden = !nightMode;
-    if(ackRow) ackRow.hidden = !nightMode;
-    const enterDesc = $('#rechargeEnterDesc');
-    if(enterDesc){
-      enterDesc.textContent = nightMode
-        ? '夜间先查卡密状态，未确认结果前不提交第二张卡密'
-        : '先查卡密状态，未确认结果前不提交第二张卡密';
-    }
-    const cancelBtn = $('#cancelRecharge');
-    if(cancelBtn) cancelBtn.textContent = nightMode ? '暂不操作，等客服上班' : '暂不进入';
-    if(modeChanged && $('#rechargeModal')?.classList.contains('show')) resetNightGate();
-  }
-  function openRecharge(){
-    applyRechargeTimeMode();
-    const modal = $('#rechargeModal');
-    rechargeTargetUrl = RECHARGE_URL;
-    modal?.classList.add('show');
-    modal?.setAttribute('aria-hidden','false');
-    document.body.classList.add('modal-open');
-    setTimeout(()=>modal?.querySelector('[role="dialog"]')?.focus?.(),0);
-    rechargeNavigated = false;
-    resetNightGate();
-  }
-  function closeRecharge(){
-    if(nightGateTimer){
-      clearInterval(nightGateTimer);
-      nightGateTimer = null;
-    }
-    const modal = $('#rechargeModal');
-    modal?.classList.remove('show');
-    modal?.setAttribute('aria-hidden','true');
-    document.body.classList.remove('modal-open');
-  }
-  function enterRecharge(){
-    if($('#rechargeEnterBtn')?.disabled) return;
-    if(rechargeNavigated) return;
-    rechargeNavigated = true;
-    openNew(rechargeTargetUrl);
-    closeRecharge();
-  }
-
-  $$('.copy-btn').forEach(btn=>btn.addEventListener('click', e=>{e.preventDefault();copyWx();}));
-  $('#closeRecharge')?.addEventListener('click', closeRecharge);
-  $('#cancelRecharge')?.addEventListener('click', closeRecharge);
-  $('#nightRechargeAck')?.addEventListener('change', updateNightGate);
-  $('#rechargeModal')?.addEventListener('click', e=>{if(e.target === e.currentTarget) closeRecharge();});
-  document.addEventListener('keydown', e=>{if(e.key === 'Escape') closeRecharge();});
-  $$('#navRecharge, .recharge-btn, a[href="https://www.gptc.cc/activate/?source=gptc"]').forEach(link=>link.addEventListener('click', e=>{
-    e.preventDefault();
-    openRecharge();
-  }));
-  $$('.rs-option').forEach(btn=>btn.addEventListener('click', e=>{
-    e.preventDefault();
-    rechargeTargetUrl = btn.getAttribute('data-url') || RECHARGE_URL;
-    enterRecharge();
-  }));
-  applyRechargeTimeMode();
-  setInterval(applyRechargeTimeMode,30000);
+  const qrModal = document.getElementById('wxQrModal');
+  function openQr(){ if(qrModal) qrModal.style.display = 'flex'; copyWx(); }
+  document.querySelectorAll('[data-copy-wx]').forEach(el=>el.addEventListener('click', openQr));
+  document.getElementById('wxQrCopyBtn')?.addEventListener('click', copyWx);
+  document.getElementById('wxQrCloseBtn')?.addEventListener('click', ()=>{ qrModal.style.display='none'; });
+  qrModal?.addEventListener('click', e=>{ if(e.target===qrModal) qrModal.style.display='none'; });
+  document.addEventListener('keydown', e=>{ if(e.key==='Escape' && qrModal.style.display==='flex') qrModal.style.display='none'; });
+  document.querySelectorAll('.faq-tab').forEach(tab=>{
+    tab.addEventListener('click', ()=>{
+      const id = tab.getAttribute('data-tab');
+      document.querySelectorAll('.faq-tab').forEach(t=>t.classList.toggle('active', t === tab));
+      document.querySelectorAll('.faq-panel').forEach(p=>p.classList.toggle('active', p.getAttribute('data-panel') === id));
+    });
+  });
 })();
 </script>
 </body>

@@ -1,7 +1,6 @@
-User-agent: Baiduspider
-Disallow: /activate/
-
 User-agent: *
+Disallow: /activate/
+Disallow: /recharge-center/
 Allow: /
 
 Sitemap: https://www.gptc.cc/sitemap.xml

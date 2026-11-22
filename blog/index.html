@@ -3,28 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GPTC.cc 充值升级指南｜Plus / Pro 开通、支付失败、续费失败</title>
-<meta name="description" content="GPTC.cc 整理 ChatGPT Plus / Pro 充值升级指南，包含支付失败、续费失败、扣款没到账、银行卡被拒、自助激活和开通前判断。">
+<title>GPTC.cc 充值升级指南｜Plus / Pro 开通、苹果礼品卡、支付失败排查</title>
+<meta name="description" content="GPTC.cc 整理 ChatGPT Plus / Pro 充值升级与避坑指南：苹果 iOS 礼品卡失败、支付宝微信开通、价格与含票表、银行卡被拒与扣款未到账排查。">
 <link rel="canonical" href="https://www.gptc.cc/blog/">
 <style>
-  :root { --bg:#f7f8fb; --panel:#fff; --text:#151823; --muted:#626b7c; --line:#e7eaf0; --accent:#2563eb; --soft:#eef5ff; }
-  * { box-sizing:border-box; }
-  body { margin:0; background:radial-gradient(circle at 12% 8%,rgba(37,99,235,.10),transparent 28%),var(--bg); color:var(--text); font-family:"HarmonyOS Sans SC","Source Han Sans SC","PingFang SC","Microsoft YaHei",sans-serif; line-height:1.7; }
-  .wrap { width:min(920px, calc(100% - 32px)); margin:0 auto; padding:28px 0 64px; }
-  .nav { display:flex; justify-content:space-between; gap:16px; align-items:center; padding:14px 0 22px; border-bottom:1px solid var(--line); }
-  .brand { color:var(--text); text-decoration:none; font-weight:950; }
-  .home { color:#fff; background:var(--accent); text-decoration:none; padding:9px 15px; border-radius:999px; font-weight:850; font-size:14px; white-space:nowrap; box-shadow:0 12px 26px rgba(37,99,235,.20); }
-  h1 { font-size:clamp(30px, 5vw, 48px); line-height:1.12; margin:42px 0 12px; letter-spacing:-.02em; }
-  .intro { color:var(--muted); max-width:720px; margin:0 0 18px; font-size:17px; }
-  .quick { display:inline-flex; color:#174ea6; background:var(--soft); text-decoration:none; border:1px solid #dbeafe; padding:9px 14px; border-radius:999px; margin:0 10px 26px 0; font-weight:850; }
-  .grid { display:grid; gap:14px; }
-  .card { display:block; text-decoration:none; color:inherit; background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:20px; box-shadow:0 12px 30px rgba(18,24,38,.05); }
-  .card:hover { border-color:#aac4ff; transform:translateY(-1px); }
-  .tag { color:var(--accent); font-size:13px; font-weight:950; }
-  .title { font-size:20px; font-weight:950; margin:6px 0; }
-  .desc { color:var(--muted); margin:0; }
-  .note { margin-top:26px; color:var(--muted); font-size:14px; }
-  @media(max-width:640px){ .nav{align-items:flex-start;flex-direction:column} }
+:root{--bg:#f8fafc;--panel:#fff;--text:#0f172a;--muted:#475569;--line:#e2e8f0;--accent:#2563eb;--accent-dark:#1d4ed8;--soft:#eff6ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"HarmonyOS Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+.topbar{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.wrap{width:min(980px,calc(100% - 32px));margin:0 auto}
+.nav{min-height:64px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.brand{display:inline-flex;align-items:center;gap:9px;color:var(--text);text-decoration:none;font-weight:900;font-size:17px}
+.brand-dot{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,#2563eb 0%,#3b82f6 100%);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:900}
+.nav-links{display:flex;gap:14px;font-size:14px;font-weight:700}
+.nav-links a{color:var(--muted);text-decoration:none}
+.home{color:#fff;background:linear-gradient(135deg,#2563eb 0%,#3b82f6 100%);text-decoration:none;padding:8px 16px;border-radius:10px;font-weight:800;font-size:13.5px;white-space:nowrap}
+.hero{background:linear-gradient(180deg,#fff 0%,#f8fafc 100%);border-bottom:1px solid var(--line);padding:40px 0 30px}
+h1{font-size:clamp(28px,4.5vw,40px);line-height:1.18;margin:0 0 12px;letter-spacing:-.02em;font-weight:900}
+.intro{color:var(--muted);max-width:720px;margin:0;font-size:16px}
+.section-label{margin:32px 0 14px;font-size:13px;font-weight:800;color:var(--accent-dark);letter-spacing:.02em}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{display:block;text-decoration:none;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 8px 22px rgba(15,23,42,.04);transition:border-color .15s,transform .15s}
+.card:hover{border-color:#93c5fd;transform:translateY(-1px)}
+.tag{display:inline-flex;padding:3px 10px;border-radius:999px;background:var(--soft);color:var(--accent-dark);font-size:12px;font-weight:800}
+.title{font-size:18px;font-weight:850;margin:10px 0 6px;line-height:1.38}
+.desc{color:var(--muted);margin:0;font-size:14px}
+.note{margin:36px 0 56px;color:var(--muted);font-size:14px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.nav{flex-wrap:wrap;padding:10px 0}.nav-links{order:3;width:100%}}
+
+/* Mobile 390px hardening: prevent table overflow & topbar button crowding */
+@media(max-width:680px){
+  .article-main table, .article table{display:block!important;width:100%!important;overflow-x:auto!important;-webkit-overflow-scrolling:touch}
+}
+@media(max-width:480px){
+  .nav-actions{gap:6px!important}
+  .nav-wx,.nav-cta,.site-nav .nav-cta,.home{padding:7px 10px!important;font-size:12.5px!important}
+  .brand,.site-brand{font-size:16px!important;gap:7px!important}
+}
 </style>
 <script>
 var _hmt = window._hmt || [];
@@ -37,107 +52,86 @@ window._hmt = _hmt;
   s.parentNode.insertBefore(hm, s);
 })();
 </script>
-<script>
-(function () {
-  if (window.__jiageConversionTrackingLoaded) return;
-  window.__jiageConversionTrackingLoaded = true;
-
-  function clean(value, maxLength) {
-    return String(value || "").replace(/\s+/g, " ").trim().slice(0, maxLength || 100);
-  }
-
-  function classify(element, url) {
-    const signal = [
-      element.getAttribute("href"),
-      element.getAttribute("data-track"),
-      element.getAttribute("data-track-event"),
-      element.textContent,
-      url.hostname,
-      url.pathname,
-    ].join(" ").toLowerCase();
-
-    if (signal.includes("fe.dtyuedan.cn") || signal.includes("购买") || signal.includes("buy")) return "purchase_click";
-    if (signal.includes("/activate") || signal.includes("recharge-go") || signal.includes("激活") || signal.includes("兑换")) return "activate_click";
-    if (signal.includes("pro") || signal.includes("5x") || signal.includes("20x")) return "pro_consult_click";
-    if (element.hasAttribute("data-copy-wx") || signal.includes("微信") || signal.includes("咨询")) return "wechat_consult_click";
-    return "";
-  }
-
-  document.addEventListener("click", function (event) {
-    const element = event.target.closest("a, button, [role='button'], [data-copy-wx]");
-    if (!element) return;
-
-    let url;
-    try {
-      url = new URL(element.getAttribute("href") || window.location.href, window.location.href);
-    } catch (error) {
-      return;
-    }
-
-    const eventName = classify(element, url);
-    if (!eventName) return;
-
-    window._hmt = window._hmt || [];
-    window._hmt.push([
-      "_trackEvent",
-      "conversion",
-      eventName,
-      clean(`${window.location.pathname}|${element.textContent}`, 160),
-    ]);
-  }, true);
-})();
-</script>
+<script src="/assets/wx-widget.js?v=20261122wx2" defer></script>
+<style>.nav-actions{display:inline-flex;align-items:center;gap:8px}.nav-wx{display:inline-flex;align-items:center;justify-content:center;padding:8px 14px;border-radius:10px;border:1px solid #e2e8f0;background:#fff;color:#0f172a;font-size:13.5px;font-weight:800;white-space:nowrap;cursor:pointer}.nav-wx:hover{background:#f8fafc}</style>
 </head>
 <body>
-<main class="wrap">
-  <nav class="nav">
-    <a class="brand" href="/">GPTC.cc · 嘉哥AI / 嘉哥GPT</a>
-    <a class="home" href="/">进入首页</a>
+<header class="topbar">
+  <nav class="wrap nav">
+    <a class="brand" href="/"><span class="brand-dot">G</span><span>GPTC.cc · 嘉哥AI</span></a>
+    <div class="nav-links">
+      <a href="/#plans">套餐价目</a>
+      <a href="/#services">发票与多模型</a>
+      <a href="/gpt-chongzhi/">GPT充值总指南</a>
+    </div>
+    <div class="nav-actions"><button class="nav-wx" type="button" data-wx-trigger>微信咨询</button><a class="home" rel="noopener" target="_blank" href="https://qfcc99.com/shop/jiage">立即充值 Plus</a></div>
   </nav>
-  <h1>GPT 充值升级前，先把状态判断清楚</h1>
-  <p class="intro">这里整理 ChatGPT Plus / Pro 开通、支付失败、续费失败、银行卡被拒和自助激活相关问题。先判断账号和付款状态，再决定是自助开通、等待处理，还是联系人工确认。</p>
-  <a target="_blank" rel="noopener" class="quick" href="https://qfcc99.com/shop/jiage">直接充值 Plus</a>
-  <a class="quick" href="/">Pro / 发票 / 对公咨询</a>
+</header>
+<section class="hero">
+  <div class="wrap">
+    <h1>GPT 充值指南与支付失败排查</h1>
+    <p class="intro">按高频问题分类整理：先看苹果礼品卡、支付宝/微信开通与价格含票表，再按报错排查银行卡被拒或扣款未到账。</p>
+  </div>
+</section>
+<main class="wrap">
+  <div class="section-label">热门必看（高频搜索专区）</div>
+  <div class="grid">
+    <a class="card" href="/blog/apple-ios-giftcard-gpt-recharge.html">
+      <span class="tag">iOS / 礼品卡</span>
+      <div class="title">苹果 iOS / 礼品卡充值 ChatGPT Plus 失败怎么办？避坑指南</div>
+      <p class="desc">美区 Apple ID 礼品卡提示无法完成购买、余额被锁与 iOS 订阅冲突处理。</p>
+    </a>
+    <a class="card" href="/blog/alipay-wechat-chatgpt-plus.html">
+      <span class="tag">国内支付</span>
+      <div class="title">支付宝 / 微信怎么充值 ChatGPT Plus？无需海外信用卡方案</div>
+      <p class="desc">对比礼品卡、虚拟卡与正规美元卡原号直充，3 分钟自助完成升级。</p>
+    </a>
+    <a class="card" href="/blog/chatgpt-plus-pro-price.html">
+      <span class="tag">价格与开票</span>
+      <div class="title">ChatGPT Plus / Pro 一个月多少钱？2026 价格与含票对照表</div>
+      <p class="desc">Plus ¥188 / Pro 100 ¥880 / Pro 200 ¥1580 / Pro 500 ¥3880 及 +5% 含票价。</p>
+    </a>
+    <a class="card" href="/gpt-chongzhi/">
+      <span class="tag">总览</span>
+      <div class="title">GPT充值完整指南：国内用户怎么开通 GPT Plus</div>
+      <p class="desc">从注册登录、付款方式对比到售后保障的完整开通说明。</p>
+    </a>
+  </div>
 
-  <section class="grid" aria-label="文章列表">
-    <a class="card" href="/blog/gpt-chongzhi-shibai.html">
-      <div class="tag">故障处理 · 2026-05-15</div>
-      <div class="title">GPT 充值失败怎么办？先按扣款状态分三步处理</div>
-      <p class="desc">GPT 充值失败后，先确认未扣款、处理中还是已扣款未生效，再决定等待、重试或换一种开通方式，避免重复付款。</p>
-    </a>
-    <a class="card" href="/blog/gpt-zhanghao-zidong-faka-pingtai.html">
-      <div class="tag">自助流程 · 2026-05-14</div>
-      <div class="title">GPT账号自动发卡平台下单前要看什么：卡密、查单和退款</div>
-      <p class="desc">GPT账号自动发卡平台重点看付款后怎么拿卡密、订单怎么查询、卡密怎么进入自助开通流程、未使用能否退款和异常时怎么找客服。</p>
-    </a>
-    <a class="card" href="/blog/gpt-chongzhi-yinhangka-bei-ju.html">
-      <div class="tag">故障处理 · 2026-05-11</div>
-      <div class="title">GPT 充值银行卡被拒怎么办？先看扣款状态再决定下一步</div>
-      <p class="desc">GPT 充值银行卡被拒时，先看页面提示、扣款记录和预授权状态，再判断是卡信息、3DS 验证、发卡行风控还是该换开通方式。</p>
-    </a>
-    <a class="card" href="/blog/chatgpt-plus-xufei-shibai.html">
-      <div class="tag">故障处理 · 2026-05-09</div>
-      <div class="title">ChatGPT Plus 续费失败怎么办？先看订阅状态和扣款记录</div>
-      <p class="desc">ChatGPT Plus 续费失败时，先确认 Plus 是否还在有效期，再看有没有续费扣款、原支付方式是否失效，以及下一步该等待、换方式还是联系客服。</p>
+  <div class="section-label">支付报错与异常订单排查</div>
+  <div class="grid">
+    <a class="card" href="/blog/chatgpt-plus-zhifu-shibai.html">
+      <span class="tag">支付失败</span>
+      <div class="title">ChatGPT Plus 付款失败怎么办？5 种报错解决方法</div>
+      <p class="desc">按具体报错定位国内卡拦截、风控与网络问题。</p>
     </a>
     <a class="card" href="/blog/chatgpt-plus-yinhangka-bei-ju.html">
-      <div class="tag">故障处理 · 2026-05-05</div>
+      <span class="tag">银行卡被拒</span>
       <div class="title">ChatGPT Plus 银行卡被拒怎么办？先按 5 步排查</div>
-      <p class="desc">看到 Your card has been declined 后，先检查卡片信息、发卡行拦截、3DS 验证和地区支持。</p>
+      <p class="desc">发卡行拒绝、3DS 验证与账单地址不匹配排查。</p>
     </a>
-    <a class="card" href="/blog/chatgpt-plus-zhifu-shibai.html">
-      <div class="tag">支付失败 · 2026-05-05</div>
-      <div class="title">ChatGPT Plus 支付失败怎么办？先确认扣款、订单状态和重试边界</div>
-      <p class="desc">看到失败提示后，不要马上连续付款。先按扣款记录、订单状态和订阅状态判断下一步。</p>
+    <a class="card" href="/blog/chatgpt-plus-xufei-shibai.html">
+      <span class="tag">续费失败</span>
+      <div class="title">ChatGPT Plus 续费失败怎么办？先看订阅状态和扣款记录</div>
+      <p class="desc">到期回退 Free、原卡无法扣款时的安全续费方法。</p>
+    </a>
+    <a class="card" href="/blog/gpt-chongzhi-budaozhang.html">
+      <span class="tag">扣款不到账</span>
+      <div class="title">GPT 充值不到账怎么办？先看账号、订单和扣款记录</div>
+      <p class="desc">已扣款但仍是 Free 时切勿重复下单，按 4 步核对。</p>
+    </a>
+    <a class="card" href="/blog/gpt-zhanghao-zidong-faka-pingtai.html">
+      <span class="tag">下单须知</span>
+      <div class="title">GPT 账号自动发卡平台下单前要看什么：卡密、查单和退款</div>
+      <p class="desc">了解自动发货、订单查询与未用卡密退款规则。</p>
     </a>
     <a class="card" href="/blog/upgrade-guide-fast.html">
-      <div class="tag">自助流程 · 2026-05-05</div>
+      <span class="tag">到账时效</span>
       <div class="title">ChatGPT Plus 开通后多久生效？先看正常和异常状态</div>
-      <p class="desc">如果开通后还没看到权限变化，先确认刷新、账号、订单和支付状态，不要反复下单。</p>
+      <p class="desc">区分正常 1–3 分钟到账与异常延迟处理。</p>
     </a>
-  </section>
-
-  <p class="note">GPTC.cc 为第三方服务网站，并非 OpenAI 或 ChatGPT 官方网站。页面中提及的产品名称仅用于说明适配对象。</p>
+  </div>
+  <p class="note">客服微信：jiage01888（Pro 升级、企业开票 +5%、对公转账与异常订单处理）。</p>
 </main>
 </body>
 </html>

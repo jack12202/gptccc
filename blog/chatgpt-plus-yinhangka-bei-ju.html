@@ -83,7 +83,7 @@ window._hmt = _hmt;
       url.pathname,
     ].join(" ").toLowerCase();
 
-    if (signal.includes("fe.dtyuedan.cn") || signal.includes("购买") || signal.includes("buy")) return "purchase_click";
+    if (signal.includes("qfcc99.com") || signal.includes("购买") || signal.includes("buy")) return "purchase_click";
     if (signal.includes("/activate") || signal.includes("recharge-go") || signal.includes("激活") || signal.includes("兑换")) return "activate_click";
     if (signal.includes("pro") || signal.includes("5x") || signal.includes("20x")) return "pro_consult_click";
     if (element.hasAttribute("data-copy-wx") || signal.includes("微信") || signal.includes("咨询")) return "wechat_consult_click";
@@ -114,12 +114,14 @@ window._hmt = _hmt;
   }, true);
 })();
 </script>
+<script src="/assets/wx-widget.js?v=20261122wx2" defer></script>
+<style>.nav-actions{display:inline-flex;align-items:center;gap:8px;flex-shrink:0}.nav-wx{display:inline-flex!important;align-items:center;justify-content:center;padding:8px 14px;border-radius:10px;border:1px solid #cbd5e1;background:#fff;color:#0f172a;font-size:13.5px;font-weight:800;white-space:nowrap;cursor:pointer}.nav-wx:hover{background:#f8fafc}</style>
 </head>
 <body>
 <main class="wrap">
   <nav class="nav">
     <a class="brand" href="/">GPTC.cc</a>
-    <a class="home" href="/">进入首页</a>
+    <div class="nav-actions"><button class="nav-wx" type="button" data-wx-trigger>微信咨询</button><a class="home" href="/">进入首页</a></div>
   </nav>
   <article>
     <h1>ChatGPT Plus 银行卡被拒怎么办？先按 5 步排查</h1>
@@ -156,11 +158,23 @@ window._hmt = _hmt;
     <div class="cta">不想继续研究卡组织、账单地址和银行风控，可以去 <a rel="noopener" target="_blank" href="https://qfcc99.com/shop/jiage">购买页</a> 购买充值卡密。</div>
     <div class="note">
       相关文章：
-      <a href="/blog/chatgpt-plus-zhifu-shibai.html">ChatGPT Plus 支付失败怎么办</a> ｜ 
-      <a href="/blog/chatgpt-plus-xufei-shibai.html">ChatGPT Plus 续费失败怎么办</a> ｜ 
+      <a href="/blog/chatgpt-plus-zhifu-shibai.html">ChatGPT Plus 支付失败怎么办</a> ｜
+      <a href="/blog/chatgpt-plus-xufei-shibai.html">ChatGPT Plus 续费失败怎么办</a> ｜
       <a href="/blog/gpt-chongzhi-shibai.html">GPT 充值失败怎么办</a>
     </div>
-  </article>
+
+<section data-gptc-cta="1" style="margin:28px 0 12px;padding:22px;border-radius:14px;border:1px solid #e2e8f0;background:#ffffff;box-shadow:0 8px 24px rgba(15,23,42,.05);">
+  <div style="font-size:12.5px;font-weight:800;color:#1d4ed8;margin-bottom:6px;">GPTC.cc · 嘉哥AI · 2025年7月稳定运营至今</div>
+  <h3 style="margin:0 0 8px;font-size:19px;font-weight:900;color:#0f172a;">ChatGPT Plus / Pro 原号直充 · 支持微信支付宝与发票对公</h3>
+  <p style="margin:0 0 14px;font-size:14.5px;line-height:1.75;color:#475569;">Plus <strong>¥188/月</strong>（含票 ¥198）、Pro 100 <strong>¥880</strong>、Pro 200 <strong>¥1580</strong>、Pro 500 <strong>¥3880</strong>，另支持 Gemini / Grok 自助充值。<strong>30 天订阅保障</strong>：失败全额退，30 天内掉订阅按比例退钱或补够 30 天（保订阅，不含平台风控封号）。</p>
+  <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
+    <a rel="noopener" target="_blank" href="https://qfcc99.com/shop/jiage" style="display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;border-radius:10px;background:linear-gradient(135deg,#2563eb 0%,#3b82f6 100%);color:#fff;font-weight:800;font-size:14px;text-decoration:none;">立即充值 Plus（¥188/月）</a>
+    <a href="/#plans" style="display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;border-radius:10px;background:#0f172a;color:#fff;font-weight:800;font-size:14px;text-decoration:none;">Pro / 开票加微信：jiage01888</a>
+  </div>
+  <div style="font-size:13.5px;color:#64748b;">延伸阅读：<a href="/blog/apple-ios-giftcard-gpt-recharge.html">苹果礼品卡充值失败避坑</a> · <a href="/blog/alipay-wechat-chatgpt-plus.html">支付宝/微信开通指南</a> · <a href="/blog/chatgpt-plus-pro-price.html">2026 价格与含票表</a></div>
+</section>
+
+</article>
 </main>
 </body>
 </html>
