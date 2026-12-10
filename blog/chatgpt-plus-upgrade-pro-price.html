@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChatGPT Plus 升级 Pro 怎么算钱？补差价、剩余时长与 iOS 规则｜GPTC.cc</title>
+<meta name="description" content="已经开通 ChatGPT Plus 还没到期，升级 Pro 100 / Pro 200 要不要补差价？剩余天数怎么算？美区 iOS App Store 订阅能否直接升 Pro？一次讲清计费与避坑规则。">
+<link rel="canonical" href="https://www.gptc.cc/blog/chatgpt-plus-upgrade-pro-price.html">
+<style>
+:root{--bg:#f8fafc;--ink:#0f172a;--muted:#475569;--light:#64748b;--line:#e2e8f0;--brand:#2563eb;--brand-dark:#1d4ed8;--soft:#eff6ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"HarmonyOS Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;line-height:1.8;-webkit-font-smoothing:antialiased}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(900px,calc(100% - 32px));margin:0 auto}
+.topbar{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:inline-flex;align-items:center;gap:9px;font-weight:900;font-size:17px;color:var(--ink);text-decoration:none!important;white-space:nowrap}
+.brand-dot{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,#2563eb 0%,#3b82f6 100%);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:900}
+.nav-links{display:flex;gap:12px;font-size:14px;font-weight:700;color:var(--muted)}
+.nav-links a{color:var(--muted)}
+.nav-cta{display:inline-flex;align-items:center;padding:8px 16px;border-radius:10px;background:linear-gradient(135deg,#2563eb 0%,#3b82f6 100%);color:#fff!important;font-size:13.5px;font-weight:800;text-decoration:none!important;white-space:nowrap}
+.hero{background:linear-gradient(180deg,#fff 0%,#f8fafc 100%);border-bottom:1px solid var(--line);padding:40px 0 32px}
+.kicker{display:inline-flex;padding:4px 12px;border-radius:999px;background:var(--soft);color:var(--brand-dark);font-size:12.5px;font-weight:800;margin-bottom:12px}
+h1{margin:0 0 12px;font-size:clamp(26px,4vw,38px);line-height:1.22;font-weight:900;letter-spacing:-.02em}
+.dek{margin:0;color:var(--muted);font-size:16px}
+.answer-box{margin-top:20px;padding:18px 20px;border-radius:14px;background:#eff6ff;border:1px solid #bfdbfe;color:#1e3a8a;font-size:15px;line-height:1.75}
+.answer-box strong{color:#0f172a}
+.article{padding:32px 0 56px}
+.article h2{margin:32px 0 12px;font-size:22px;font-weight:850;color:var(--ink)}
+.article p,.article li{color:var(--muted);font-size:16px}
+.article ul,.article ol{padding-left:20px}
+.article table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:16px 0}
+.article th,.article td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;font-size:14.5px;vertical-align:top}
+.article th{background:#f8fafc;color:var(--ink);font-weight:800}
+.faq-list details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+.faq-list summary{cursor:pointer;font-weight:800;color:var(--ink);font-size:15.5px;list-style:none}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list details p{margin:10px 0 0;font-size:14.5px;color:var(--muted)}
+.cta-box{margin-top:36px;padding:24px;border-radius:16px;border:1px solid var(--line);background:#fff;box-shadow:0 8px 24px rgba(15,23,42,.05)}
+.cta-box h3{margin:0 0 8px;font-size:19px;font-weight:900}
+.cta-box p{margin:0 0 16px;font-size:14.5px;color:var(--muted)}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 18px;border-radius:10px;font-size:14px;font-weight:800;border:1px solid transparent;text-decoration:none!important}
+.btn-p{background:linear-gradient(135deg,#2563eb 0%,#3b82f6 100%);color:#fff!important}
+.btn-n{background:#0f172a;color:#fff!important}
+.btn-o{background:#fff;color:var(--ink)!important;border-color:var(--line)}
+.footer{border-top:1px solid var(--line);background:#fff;padding:24px 0 40px;font-size:13.5px;color:var(--light)}
+.toast{position:fixed;left:50%;bottom:32px;transform:translateX(-50%);padding:10px 16px;border-radius:10px;background:#0f172a;color:#fff;font-size:14px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .18s}
+.toast.show{opacity:1}
+@media(max-width:640px){.nav{flex-wrap:wrap;padding:10px 0}.nav-links{order:3;width:100%}}
+@media(max-width:680px){
+  .article table{display:block!important;width:100%!important;overflow-x:auto!important;-webkit-overflow-scrolling:touch}
+}
+@media(max-width:480px){
+  .nav-actions{gap:6px!important}
+  .nav-wx,.nav-cta{padding:7px 10px!important;font-size:12.5px!important}
+  .brand{font-size:16px!important;gap:7px!important}
+}
+</style>
+<script>
+var _hmt = window._hmt || [];
+window._hmt = _hmt;
+(function() {
+  if (!/^(?:www\.)?gptc\.cc$/i.test(window.location.hostname)) return;
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?8da1b6039025ccb7673c067c21447e58";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "ChatGPT Plus 升级 Pro 怎么算钱？补差价、剩余时长与 iOS 规则详解",
+      "description": "讲清 ChatGPT Plus 未到期升级 Pro 100 / Pro 200 的计费逻辑、剩余天数折抵规则、美区 iOS 订阅冲突处理，以及国内原号直充方案。",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "GPTC.cc 嘉哥AI"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "GPTC.cc 嘉哥AI",
+        "url": "https://www.gptc.cc/"
+      },
+      "mainEntityOfPage": "https://www.gptc.cc/blog/chatgpt-plus-upgrade-pro-price.html"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "ChatGPT Plus 还没到期（比如刚开了 10 天）升级 Pro，怎么算钱？会补差价吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "网页端官方渠道直接升级 Pro 时，会立即开启新的 30 天 Pro 账单周期，Plus 剩余未用天数通常按比例在结算页折抵或原路退还，最终以官方结账页实时显示金额为准。但通过第三方原号直充渠道升级 Pro 时，通常无法直接跨渠道按天补差价，建议先核对账号当前订阅来源与到期日。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "开 ChatGPT Pro 100 或 Pro 200，必须先买 Plus 再升级吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。免费版（Free）ChatGPT 账号在网页端可以直接升级到 Pro 100 或 Pro 200，无需先花钱买 Plus 再二次升级，避免重复花钱和账单周期冲突。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "美区 iOS App Store 订阅的 ChatGPT Plus，可以直接在网页端升级 Pro 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能直接用网页端卡密覆盖。苹果内购订阅归 Apple 账单管理，网页端无法直接接管或折抵 iOS 周期。如需升级 Pro，需先在 iPhone 订阅设置中关闭续费并等周期结束，或联系客服微信 jiage01888 核对账号当前状态后再安排升级。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "升级到 Pro 之后，原来的 Plus 剩余时长会叠加到 Pro 里吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会叠加成 30 天 + 剩余天数。无论网页端还是重新开通，Pro 生效后都会从升级当天重新计算完整的 30 天 Pro 周期，原来的聊天记录、自定义 GPT 和项目上下文全部完整保留。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "国内升级 ChatGPT Pro 100 / Pro 200 多少钱？支持公司报销开票吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GPTC.cc 原号开通个人版价格为 Pro 100 ¥880/月、Pro 200 ¥1,580/月、Pro 500 ¥3,880/月；另提供企业报销/对公专享版（含正规电子发票与对公结算对接）：Pro 100 ¥930/月、Pro 200 ¥1,660/月、Pro 500 ¥4,080/月。下单前联系微信 jiage01888 确认账号状态即可。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "GPTC.cc 首页",
+          "item": "https://www.gptc.cc/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "充值指南目录",
+          "item": "https://www.gptc.cc/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ChatGPT Plus 升级 Pro 补差价与 iOS 规则",
+          "item": "https://www.gptc.cc/blog/chatgpt-plus-upgrade-pro-price.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script src="/assets/wx-widget.js?v=20261122wx2" defer></script>
+<style>.nav-actions{display:inline-flex;align-items:center;gap:8px}.nav-wx{display:inline-flex;align-items:center;justify-content:center;padding:8px 14px;border-radius:10px;border:1px solid #e2e8f0;background:#fff;color:#0f172a;font-size:13.5px;font-weight:800;white-space:nowrap;cursor:pointer}.nav-wx:hover{background:#f8fafc}</style>
+</head>
+<body>
+<header class="topbar">
+  <nav class="wrap nav">
+    <a class="brand" href="/"><span class="brand-dot">G</span><span>GPTC.cc · 嘉哥AI</span></a>
+    <div class="nav-links">
+      <a href="/#plans">套餐价目</a>
+      <a href="/gpt-chongzhi/">GPT充值指南</a>
+      <a href="/blog/">全部文章</a>
+    </div>
+    <div class="nav-actions"><button class="nav-wx" type="button" data-copy-wx>微信咨询</button><a class="nav-cta" rel="noopener" target="_blank" href="https://qfcc99.com/shop/jiage">立即充值 Plus</a></div>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <span class="kicker">Pro 升级计费与避坑</span>
+      <h1>ChatGPT Plus 升级 Pro 怎么算钱？补差价、剩余时长与 iOS 规则详解</h1>
+      <p class="dek">刚开几天 Plus 想换 Pro 100 / Pro 200，要不要先买 Plus？剩下的钱会不会浪费？苹果 iOS 订阅怎么处理？一篇讲清 3 种常见场景。</p>
+      <div class="answer-box">
+        <strong>先看核心结论：</strong>① <strong>免费号可以直接升 Pro，不需要先买 Plus</strong>；② 官方网页端自带信用卡直接从 Plus 升 Pro，会重算 30 天 Pro 周期并由官方按剩余天数折抵/退款（以结算页实时显示为准）；③ <strong>第三方代充或美区 iOS 订阅无法跨通道直接“补差价”</strong>，盲目覆盖容易冲突，升级前先核对订阅来源与到期时间最稳妥。
+      </div>
+      <div class="btn-row hero-wx-row" style="margin-top:16px;"><button class="btn btn-n" type="button" data-copy-wx>Pro 升级前免费核对账号（微信 jiage01888）</button><a class="btn btn-p" rel="noopener" target="_blank" href="https://qfcc99.com/shop/jiage">普通续费 Plus（¥188/月）</a></div>
+    </div>
+  </section>
+
+  <article class="wrap article">
+    <h2>一、3 种不同 Plus 来源升级 Pro：计费与时长对比表</h2>
+    <p>很多人问“我开了 10 天 Plus，现在升级 Pro 100 或 Pro 200，之前的钱怎么办？时间怎么算？”——答案取决于你<strong>当前的 Plus 是通过什么通道开通的</strong>：</p>
+    <table>
+      <thead>
+        <tr>
+          <th>当前 Plus 订阅来源</th>
+          <th>能否直接按天补差价？</th>
+          <th>Pro 周期怎么算</th>
+          <th>推荐稳妥操作</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1. 官方网页端（自有海外卡）</strong></td>
+          <td>官方结算页自动按未用天数折抵或原路退还（以结账页为准）</td>
+          <td>升级当天重置为新的 30 天 Pro 周期（不叠加原天数）</td>
+          <td>直接在网页端点 Upgrade，看清最终实付金额再确认</td>
+        </tr>
+        <tr>
+          <td><strong>2. 美区 iOS App Store 内购</strong></td>
+          <td><strong>不支持跨网页端补差价</strong>（Apple 独立计费）</td>
+          <td>网页端无法覆盖生效中的苹果订阅</td>
+          <td>先在 iPhone 取消自动续费，等 Plus 彻底到期变 Free 后再升 Pro；急用请先加微信确认</td>
+        </tr>
+        <tr>
+          <td><strong>3. 第三方原号直充 / 激活码</strong></td>
+          <td><strong>跨渠道不支持按天补差价</strong></td>
+          <td>需按整月 Pro 方案重新开通，生效后享完整 30 天 Pro</td>
+          <td>若 Plus 仅剩 3–5 天，建议到期后直接升 Pro；若刚充不久急需 Codex/高额度，先联系客服评估方案</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>二、常见误区：买 Pro 100 / Pro 200 必须先买 Plus 吗？</h2>
+    <p><strong>完全不需要。</strong>很多用户在 iOS 客户端或旧教程里看到必须一步步从 Go / Plus 往上升级，其实在 ChatGPT 网页端，<strong>免费版（Free）账号可以直接一步开通 Pro 100 或 Pro 200</strong>。如果你明确需要高频写代码、跑 Codex 或深度研究，直接开 Pro 反而更省钱，避免先花 ¥188 买 Plus 又立刻闲置。</p>
+
+    <h2>三、2026 国内升级 ChatGPT Pro 全档位参考价（含企业开票版）</h2>
+    <p>Pro 属于高客单原号开通服务，开通前均由嘉哥人工先核对你的账号订阅状态（防止 iOS 冲突或异常账号白花钱），支持微信/支付宝付款及企业对公转账：</p>
+    <table>
+      <thead>
+        <tr>
+          <th>套餐档位</th>
+          <th>个人原号开通价</th>
+          <th>企业报销 / 对公专享版</th>
+          <th>适合人群</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>ChatGPT Plus</strong></td>
+          <td><strong>¥188 / 月</strong></td>
+          <td>¥198 / 月</td>
+          <td>日常办公、写作翻译、轻度编程</td>
+        </tr>
+        <tr>
+          <td><strong>ChatGPT Pro 100（5X）</strong></td>
+          <td><strong>¥880 / 月</strong></td>
+          <td>¥930 / 月</td>
+          <td>Plus 经常撞 5 小时上限的高频开发者、Codex 用户</td>
+        </tr>
+        <tr>
+          <td><strong>ChatGPT Pro 200（20X）</strong></td>
+          <td><strong>¥1,580 / 月</strong></td>
+          <td>¥1,660 / 月</td>
+          <td>重度科研、长时间多文件重构与复杂工作流</td>
+        </tr>
+        <tr>
+          <td><strong>ChatGPT Pro 500</strong></td>
+          <td><strong>¥3,880 / 月</strong></td>
+          <td>¥4,080 / 月</td>
+          <td>重度工作室、自动化工作流与企业核心研发团队</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>想进一步对比全部套餐权益与避坑说明，可查看 <a href="/blog/chatgpt-plus-pro-price.html">ChatGPT Plus / Pro 完整价格对照表</a>。</p>
+
+    <h2>四、升级 Pro 前的 3 条防坑检查</h2>
+    <ol>
+      <li><strong>不要手动点“立刻删号或乱换渠道覆盖”</strong>：先打开 ChatGPT 左下角 <code>Settings → Subscription</code> 截图，看清当前是 Web 订阅还是 Apple iOS 订阅、具体到期日是哪天。</li>
+      <li><strong>确认账号历史干净</strong>：如果账号之前买过几十元的低价共享号、刷过 0 元购漏洞，不建议往高风险旧号上直接充 ¥880–¥1,580 的 Pro，换自有干净邮箱更稳妥。</li>
+      <li><strong>需要公司报销或科研经费对公</strong>：下单前直接说明选择<strong>企业报销/对公专享版</strong>，提前确认抬头与开票邮箱，支持对公银行账户转账与正规电子发票。</li>
+    </ol>
+
+    <h2>五、ChatGPT Plus 升级 Pro 常见问题 FAQ</h2>
+    <div class="faq-list">
+      <details open>
+        <summary>ChatGPT Plus 还没到期（比如刚开了 10 天）升级 Pro，怎么算钱？会补差价吗？</summary>
+        <p>网页端官方渠道直接升级 Pro 时，会立即开启新的 30 天 Pro 账单周期，Plus 剩余未用天数通常按比例在结算页折抵或原路退还，最终以官方结账页实时显示金额为准。但通过第三方原号直充渠道升级 Pro 时，通常无法直接跨渠道按天补差价，建议先核对账号当前订阅来源与到期日。</p>
+      </details>
+      <details open>
+        <summary>开 ChatGPT Pro 100 或 Pro 200，必须先买 Plus 再升级吗？</summary>
+        <p>不需要。免费版（Free）ChatGPT 账号在网页端可以直接升级到 Pro 100 或 Pro 200，无需先花钱买 Plus 再二次升级，避免重复花钱和账单周期冲突。</p>
+      </details>
+      <details>
+        <summary>美区 iOS App Store 订阅的 ChatGPT Plus，可以直接在网页端升级 Pro 吗？</summary>
+        <p>不能直接用网页端卡密覆盖。苹果内购订阅归 Apple 账单管理，网页端无法直接接管或折抵 iOS 周期。如需升级 Pro，需先在 iPhone 订阅设置中关闭续费并等周期结束，或联系客服微信 <strong>jiage01888</strong> 核对账号当前状态后再安排升级。</p>
+      </details>
+      <details>
+        <summary>升级到 Pro 之后，原来的 Plus 剩余时长会叠加到 Pro 里吗？</summary>
+        <p>不会叠加成 30 天 + 剩余天数。无论网页端还是重新开通，Pro 生效后都会从升级当天重新计算完整的 30 天 Pro 周期，原来的聊天记录、自定义 GPT 和项目上下文全部完整保留。</p>
+      </details>
+      <details>
+        <summary>国内升级 ChatGPT Pro 100 / Pro 200 多少钱？支持公司报销开票吗？</summary>
+        <p>GPTC.cc 原号开通个人版价格为 Pro 100 ¥880/月、Pro 200 ¥1,580/月、Pro 500 ¥3,880/月；另提供企业报销/对公专享版（含正规电子发票与对公结算对接）：Pro 100 ¥930/月、Pro 200 ¥1,660/月、Pro 500 ¥4,080/月。下单前联系微信 <strong>jiage01888</strong> 确认账号状态即可。</p>
+      </details>
+    </div>
+
+    <section class="cta-box">
+      <h3>不确定你的账号能不能直接升 Pro？先免费核对再下单</h3>
+      <p>发一张 ChatGPT 订阅状态截图给嘉哥（微信 <strong>jiage01888</strong>），1 分钟帮你确认是否会和 iOS 订阅冲突、该选 Pro 100 还是 Pro 200。全系享 <strong>30 天订阅保障</strong>（失败全额退，掉订阅按比例退或补，保订阅不含平台风控封号）。</p>
+      <div class="btn-row">
+        <button class="btn btn-n" type="button" data-copy-wx>加微信核对账号 / 开通 Pro（jiage01888）</button>
+        <a class="btn btn-p" rel="noopener" target="_blank" href="https://qfcc99.com/shop/jiage">自助充值 Plus（¥188/月）</a>
+        <a class="btn btn-o" href="/#plans">返回查看全部套餐</a>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <a href="/">GPTC.cc 首页</a> · <a href="/blog/">充值指南目录</a> · <a href="/blog/chatgpt-plus-pro-price.html">套餐价格表</a> · <a rel="noopener" target="_blank" href="https://qfcc99.com/shop/jiage">立即充值 Plus</a>
+    <p style="margin:8px 0 0;">声明：GPTC.cc 为第三方信息与充值协助网站，并非 OpenAI 官方网站。</p>
+  </div>
+</footer>
+<div id="wxQrModal" role="dialog" aria-modal="true" style="position:fixed;inset:0;z-index:999;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(15,23,42,.55);backdrop-filter:blur(4px);">
+  <div style="width:min(380px,100%);background:#fff;border-radius:18px;padding:24px;box-shadow:0 24px 60px rgba(15,23,42,.24);text-align:center;">
+    <div style="display:inline-flex;padding:4px 12px;border-radius:999px;background:#eff6ff;color:#1d4ed8;font-size:12px;font-weight:800;margin-bottom:8px;">嘉哥AI 人工对接</div>
+    <h3 style="margin:0 0 6px;font-size:20px;font-weight:900;color:#0f172a;">扫码添加嘉哥微信</h3>
+    <p style="margin:0 0 14px;font-size:13.5px;color:#475569;line-height:1.6;">Pro 100/200/500 账号状态核对、企业报销开票、对公转账与 Gemini/Grok 一对一办理（9:00–23:00）。</p>
+    <img src="/assets/wx-contact.jpg" alt="嘉哥AI 微信二维码 jiage01888" style="width:210px;max-width:100%;height:auto;border-radius:12px;border:1px solid #e2e8f0;display:block;margin:0 auto 12px;">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-radius:12px;background:#f8fafc;border:1px solid #e2e8f0;margin-bottom:12px;">
+      <div style="text-align:left;"><div style="font-size:11.5px;color:#64748b;">微信号</div><strong style="font-size:16px;color:#0f172a;">jiage01888</strong></div>
+      <button type="button" id="wxQrCopyBtn" style="padding:8px 14px;border-radius:9px;border:0;background:linear-gradient(135deg,#2563eb 0%,#3b82f6 100%);color:#fff;font-size:13px;font-weight:800;cursor:pointer;">复制微信号</button>
+    </div>
+    <button type="button" id="wxQrCloseBtn" style="width:100%;padding:10px;border-radius:10px;border:1px solid #e2e8f0;background:#fff;color:#475569;font-size:14px;font-weight:700;cursor:pointer;">关闭</button>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+const qm=document.getElementById('wxQrModal');
+const cp=()=>{const t=document.getElementById('toast');const show=m=>{t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2400);};if(navigator.clipboard) navigator.clipboard.writeText('jiage01888').then(()=>show('已复制微信号：jiage01888')).catch(()=>show('微信号：jiage01888'));else show('微信号：jiage01888');};
+document.getElementById('wxQrCopyBtn')?.addEventListener('click',cp);
+document.getElementById('wxQrCloseBtn')?.addEventListener('click',()=>{qm.style.display='none';});
+qm?.addEventListener('click',e=>{if(e.target===qm)qm.style.display='none';});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&qm.style.display==='flex')qm.style.display='none';});
+document.querySelectorAll('[data-copy-wx]').forEach(b=>b.addEventListener('click',()=>{if(qm)qm.style.display='flex';
+  const t=document.getElementById('toast');
+  const show=m=>{t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2400);};
+  if(navigator.clipboard) navigator.clipboard.writeText('jiage01888').then(()=>show('已复制微信号：jiage01888')).catch(()=>show('微信号：jiage01888'));
+  else show('微信号：jiage01888');
+}));
+</script>
+</body>
+</html>
